@@ -6,7 +6,7 @@ MASTER_SYLLABUS_COVERAGE.csv from a single zero-omission syllabus registry.
 import csv
 from pathlib import Path
 
-ROOT = Path("/home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE")
+ROOT = Path(__file__).resolve().parents[1]
 
 # Schema: (id, paper, section, official_clause, subtopic, shared_concept_id, target_file, prereqs)
 SYLLABUS_ITEMS = [

@@ -2,14 +2,14 @@
 
 - **Retrieval Date:** 2026-12-06
 - **Total Verified PYQs:** 132
-- **Total Unverified PYQs:** 63 (GATE 2024 DA Q.2–Q.10, Q.12–Q.65 — logged in [UNVERIFIED_QUESTIONS.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/PYQ_DATABASE/UNVERIFIED_QUESTIONS.md))
+- **Total Unverified PYQs:** 63 (GATE 2024 DA Q.2–Q.10, Q.12–Q.65 — logged in [UNVERIFIED_QUESTIONS.md](UNVERIFIED_QUESTIONS.md))
 
 ## Files in This Database
-- [DA_PYQ_ROWS.csv](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/PYQ_DATABASE/DA_PYQ_ROWS.csv) — Structured CSV of all 132 verified PYQs
-- [GATE_DA_2024.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/PYQ_DATABASE/DA/GATE_DA_2024.md) — GATE 2024 DA (IISc Bengaluru): 2 verified, 63 unverified
-- [GATE_DA_2025.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/PYQ_DATABASE/DA/GATE_DA_2025.md) — GATE 2025 DA (IIT Roorkee): 65 verified, 0 unverified
-- [GATE_DA_2026.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/PYQ_DATABASE/DA/GATE_DA_2026.md) — GATE 2026 DA (IIT Guwahati): 65 verified, 0 unverified
-- [UNVERIFIED_QUESTIONS.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/PYQ_DATABASE/UNVERIFIED_QUESTIONS.md) — 63 unverified GATE 2024 DA entries
+- [DA_PYQ_ROWS.csv](DA_PYQ_ROWS.csv) — Structured CSV of all 132 verified PYQs
+- [GATE_DA_2024.md](DA/GATE_DA_2024.md) — GATE 2024 DA (IISc Bengaluru): 2 verified, 63 unverified
+- [GATE_DA_2025.md](DA/GATE_DA_2025.md) — GATE 2025 DA (IIT Roorkee): 65 verified, 0 unverified
+- [GATE_DA_2026.md](DA/GATE_DA_2026.md) — GATE 2026 DA (IIT Guwahati): 65 verified, 0 unverified
+- [UNVERIFIED_QUESTIONS.md](UNVERIFIED_QUESTIONS.md) — 63 unverified GATE 2024 DA entries
 
 ## Breakdown by Question Type & Difficulty (Verified)
 - **By Type:** MCQ: 70, MSQ: 32, NAT: 30

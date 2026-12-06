@@ -124,19 +124,19 @@
 
 A self-contained, first-principles, continuously maintainable preparation library for **GATE Computer Science & Information Technology (CS)** and **GATE Data Science & Artificial Intelligence (DA)**.
 
-> **Syllabus Baseline Notice**: As of **2026-12-06**, the official GATE 2028 syllabi have not been published. This library is built against the latest official **GATE 2027** CS, DA, and General Aptitude syllabi published by **IIT Madras** (`gate2027.iitm.ac.in`), stored with SHA-256 hashes in [OFFICIAL_SOURCES/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/OFFICIAL_SOURCES/).
+> **Syllabus Baseline Notice**: As of **2026-12-06**, the official GATE 2028 syllabi have not been published. This library is built against the latest official **GATE 2027** CS, DA, and General Aptitude syllabi published by **IIT Madras** (`gate2027.iitm.ac.in`), stored with SHA-256 hashes in [OFFICIAL_SOURCES/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/OFFICIAL_SOURCES/).
 
 ## Key Statistics (Verified)
-- **Syllabus Coverage**: **124** traceable syllabus IDs in [MASTER_SYLLABUS_COVERAGE.csv](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/MASTER_SYLLABUS_COVERAGE.csv) (`CS-*`, `DA-*`, `GA-*`)
-- **Study Modules**: **67** comprehensive 10-section (A–J) modules (**28,277 lines** total) across [SHARED_CONCEPTS/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/), [GATE_CS/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/), [GATE_DA/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_DA/), and [GENERAL_APTITUDE/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GENERAL_APTITUDE/)
-- **Verified Official PYQs**: **285** verified questions (**153 CS** + **132 DA**) in [PYQ_MASTER_INDEX.csv](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/PYQ_DATABASE/PYQ_MASTER_INDEX.csv), with unverified/image-only questions honestly logged in [UNVERIFIED_QUESTIONS.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/PYQ_DATABASE/UNVERIFIED_QUESTIONS.md)
-- **Assessments & Formula Books**: [FORMULA_BOOK/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/FORMULA_BOOK/), [REVISION_NOTES/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/REVISION_NOTES/), [ORIGINAL_PRACTICE/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/ORIGINAL_PRACTICE/), and [ASSESSMENT/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/ASSESSMENT/)
+- **Syllabus Coverage**: **124** traceable syllabus IDs in [MASTER_SYLLABUS_COVERAGE.csv](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/MASTER_SYLLABUS_COVERAGE.csv) (`CS-*`, `DA-*`, `GA-*`)
+- **Study Modules**: **67** comprehensive 10-section (A–J) modules (**28,277 lines** total) across [SHARED_CONCEPTS/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/), [GATE_CS/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_CS/), [GATE_DA/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_DA/), and [GENERAL_APTITUDE/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GENERAL_APTITUDE/)
+- **Verified Official PYQs**: **285** verified questions (**153 CS** + **132 DA**) in [PYQ_MASTER_INDEX.csv](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/PYQ_DATABASE/PYQ_MASTER_INDEX.csv), with unverified/image-only questions honestly logged in [UNVERIFIED_QUESTIONS.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/PYQ_DATABASE/UNVERIFIED_QUESTIONS.md)
+- **Assessments & Formula Books**: [FORMULA_BOOK/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/FORMULA_BOOK/), [REVISION_NOTES/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/REVISION_NOTES/), [ORIGINAL_PRACTICE/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/ORIGINAL_PRACTICE/), and [ASSESSMENT/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/ASSESSMENT/)
 
 ## Where to Begin
-1. Read [START_HERE.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/START_HERE.md) for your learning roadmap.
-2. Read [STUDY_METHOD.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/STUDY_METHOD.md) for the 5-step mastery loop and CS+DA dual-paper strategy.
-3. Use [MASTER_INDEX.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/MASTER_INDEX.md) to jump to any concept, syllabus ID, or PYQ.
-4. Check [CONTENT_AUDIT.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/QUALITY_ASSURANCE/CONTENT_AUDIT.md) for audit status and [MAINTENANCE_GUIDE.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/MAINTENANCE_GUIDE.md) when GATE 2028 syllabi or new papers are released.
+1. Read [START_HERE.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/START_HERE.md) for your learning roadmap.
+2. Read [STUDY_METHOD.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/STUDY_METHOD.md) for the 5-step mastery loop and CS+DA dual-paper strategy.
+3. Use [MASTER_INDEX.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/MASTER_INDEX.md) to jump to any concept, syllabus ID, or PYQ.
+4. Check [CONTENT_AUDIT.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/QUALITY_ASSURANCE/CONTENT_AUDIT.md) for audit status and [MAINTENANCE_GUIDE.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/MAINTENANCE_GUIDE.md) when GATE 2028 syllabi or new papers are released.
 
 
 
@@ -154,11 +154,11 @@ Designed for a **2nd-year B.Tech CS + IITM BS Data Science** student aiming to b
 
 ### Stage 1: Shared Mathematical & Algorithmic Foundations (`SHARED_CONCEPTS/`)
 Every module here counts toward **both** GATE CS and GATE DA:
-1. **Probability & Statistics**: [01_Probability_Axioms_and_Bayes.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md) -> [02_Random_Variables_and_Expectation.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/02_Random_Variables_and_Expectation.md) -> [03_Standard_Distributions.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/03_Standard_Distributions.md)
-2. **Linear Algebra**: [01_Matrices_Determinants_Rank.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/01_Matrices_Determinants_Rank.md) -> [02_Systems_of_Linear_Equations.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/02_Systems_of_Linear_Equations.md) -> [03_Eigenvalues_and_Eigenvectors.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/03_Eigenvalues_and_Eigenvectors.md) -> [04_Matrix_Decompositions_LU_SVD.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/04_Matrix_Decompositions_LU_SVD.md)
-3. **Calculus**: [01_Limits_Continuity_Differentiability.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/01_Limits_Continuity_Differentiability.md) -> [02_Mean_Value_Theorem_and_Taylor_Series.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/02_Mean_Value_Theorem_and_Taylor_Series.md) -> [03_Maxima_Minima_and_Optimization.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/03_Maxima_Minima_and_Optimization.md)
-4. **Data Structures & Graphs**: [01_Linear_Data_Structures.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md) -> [02_Trees_BST_and_Heaps.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/02_Trees_BST_and_Heaps.md) -> [03_Graphs_and_Traversals.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/03_Graphs_and_Traversals.md) -> [04_Hashing.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/04_Hashing.md)
-5. **Databases Core**: [01_ER_Model_and_Relational_Model.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Databases/01_ER_Model_and_Relational_Model.md) -> [02_Relational_Algebra_TRC_SQL.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Databases/02_Relational_Algebra_TRC_SQL.md) -> [03_Normalization_and_Normal_Forms.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Databases/03_Normalization_and_Normal_Forms.md) -> [04_Indexing_B_and_BPlus_Trees.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Databases/04_Indexing_B_and_BPlus_Trees.md)
+1. **Probability & Statistics**: [01_Probability_Axioms_and_Bayes.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md) -> [02_Random_Variables_and_Expectation.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/02_Random_Variables_and_Expectation.md) -> [03_Standard_Distributions.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/03_Standard_Distributions.md)
+2. **Linear Algebra**: [01_Matrices_Determinants_Rank.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/01_Matrices_Determinants_Rank.md) -> [02_Systems_of_Linear_Equations.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/02_Systems_of_Linear_Equations.md) -> [03_Eigenvalues_and_Eigenvectors.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/03_Eigenvalues_and_Eigenvectors.md) -> [04_Matrix_Decompositions_LU_SVD.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/04_Matrix_Decompositions_LU_SVD.md)
+3. **Calculus**: [01_Limits_Continuity_Differentiability.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/01_Limits_Continuity_Differentiability.md) -> [02_Mean_Value_Theorem_and_Taylor_Series.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/02_Mean_Value_Theorem_and_Taylor_Series.md) -> [03_Maxima_Minima_and_Optimization.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/03_Maxima_Minima_and_Optimization.md)
+4. **Data Structures & Graphs**: [01_Linear_Data_Structures.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md) -> [02_Trees_BST_and_Heaps.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/02_Trees_BST_and_Heaps.md) -> [03_Graphs_and_Traversals.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/03_Graphs_and_Traversals.md) -> [04_Hashing.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/04_Hashing.md)
+5. **Databases Core**: [01_ER_Model_and_Relational_Model.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Databases/01_ER_Model_and_Relational_Model.md) -> [02_Relational_Algebra_TRC_SQL.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Databases/02_Relational_Algebra_TRC_SQL.md) -> [03_Normalization_and_Normal_Forms.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Databases/03_Normalization_and_Normal_Forms.md) -> [04_Indexing_B_and_BPlus_Trees.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Databases/04_Indexing_B_and_BPlus_Trees.md)
 
 ### Stage 2: Branch into Track-Specific Core
 - **GATE CS Track** (`GATE_CS/`): Discrete Math -> Digital Logic -> COA -> C Programming & Recursion -> Algorithms -> TOC -> Compiler Design -> OS -> Transactions -> Computer Networks.
@@ -168,7 +168,7 @@ Every module here counts toward **both** GATE CS and GATE DA:
 - Do 15–20 minutes daily across Verbal, Quantitative/Analytical, and Spatial Aptitude — GA is 15 free marks in both papers.
 
 ### Stage 4: PYQs, Formula Books & Timed Mocks
-- Solve verified PYQs in [PYQ_DATABASE/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/PYQ_DATABASE/), review [FORMULA_BOOK/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/FORMULA_BOOK/) & [REVISION_NOTES/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/REVISION_NOTES/), and take timed tests in [ASSESSMENT/](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/ASSESSMENT/) while logging errors in [ERROR_ANALYSIS_TEMPLATE.md](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/ASSESSMENT/ERROR_ANALYSIS_TEMPLATE.md).
+- Solve verified PYQs in [PYQ_DATABASE/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/PYQ_DATABASE/), review [FORMULA_BOOK/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/FORMULA_BOOK/) & [REVISION_NOTES/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/REVISION_NOTES/), and take timed tests in [ASSESSMENT/](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/ASSESSMENT/) while logging errors in [ERROR_ANALYSIS_TEMPLATE.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/ASSESSMENT/ERROR_ANALYSIS_TEMPLATE.md).
 
 
 
@@ -253,7 +253,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 # GATE CS Complete Formula Book (Exam-Ready Reference)
 
 > **Scope**: All 10 GATE Computer Science & Information Technology (CS) sections, with **exact validity conditions, assumptions, and units** for every formula.
-> **Cross-links**: Mapped to modules in [`../SHARED_CONCEPTS/`](../SHARED_CONCEPTS/), [`../GATE_CS/`](../GATE_CS/), and paired with [`../REVISION_NOTES/GATE_CS_HIGH_YIELD_REVISION.md`](../REVISION_NOTES/GATE_CS_HIGH_YIELD_REVISION.md).
+> **Cross-links**: Mapped to modules in [`../SHARED_CONCEPTS/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/), [`../GATE_CS/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_CS/), and paired with [`../REVISION_NOTES/GATE_CS_HIGH_YIELD_REVISION.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/REVISION_NOTES/GATE_CS_HIGH_YIELD_REVISION.md).
 
 ---
 
@@ -278,7 +278,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ## Section 1: Engineering Mathematics
 
 ### 1.1 Discrete Mathematics
-> *Cross-reference*: [`../GATE_CS/Theory_of_Computation/`](../GATE_CS/Theory_of_Computation/) (sets/graphs/logic foundations).
+> *Cross-reference*: [`../GATE_CS/Theory_of_Computation/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_CS/Theory_of_Computation/) (sets/graphs/logic foundations).
 
 #### Propositional & First-Order Logic
 | Concept / Formula | Expression | Validity Conditions / Notes |
@@ -323,7 +323,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ### 1.2 Linear Algebra
-> *Cross-reference*: [`../SHARED_CONCEPTS/Linear_Algebra/01_Matrices_Determinants_Rank.md`](../SHARED_CONCEPTS/Linear_Algebra/01_Matrices_Determinants_Rank.md), [`02_Systems_of_Linear_Equations.md`](../SHARED_CONCEPTS/Linear_Algebra/02_Systems_of_Linear_Equations.md), [`03_Eigenvalues_and_Eigenvectors.md`](../SHARED_CONCEPTS/Linear_Algebra/03_Eigenvalues_and_Eigenvectors.md), [`04_Matrix_Decompositions_LU_SVD.md`](../SHARED_CONCEPTS/Linear_Algebra/04_Matrix_Decompositions_LU_SVD.md).
+> *Cross-reference*: [`../SHARED_CONCEPTS/Linear_Algebra/01_Matrices_Determinants_Rank.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/01_Matrices_Determinants_Rank.md), [`02_Systems_of_Linear_Equations.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/02_Systems_of_Linear_Equations.md), [`03_Eigenvalues_and_Eigenvectors.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/03_Eigenvalues_and_Eigenvectors.md), [`04_Matrix_Decompositions_LU_SVD.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/04_Matrix_Decompositions_LU_SVD.md).
 
 | Concept / Formula | Expression | Validity Conditions / Notes |
 |---|---|---|
@@ -344,7 +344,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ### 1.3 Calculus
-> *Cross-reference*: [`../SHARED_CONCEPTS/Calculus/01_Limits_Continuity_Differentiability.md`](../SHARED_CONCEPTS/Calculus/01_Limits_Continuity_Differentiability.md), [`02_Mean_Value_Theorem_and_Taylor_Series.md`](../SHARED_CONCEPTS/Calculus/02_Mean_Value_Theorem_and_Taylor_Series.md), [`03_Maxima_Minima_and_Optimization.md`](../SHARED_CONCEPTS/Calculus/03_Maxima_Minima_and_Optimization.md).
+> *Cross-reference*: [`../SHARED_CONCEPTS/Calculus/01_Limits_Continuity_Differentiability.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/01_Limits_Continuity_Differentiability.md), [`02_Mean_Value_Theorem_and_Taylor_Series.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/02_Mean_Value_Theorem_and_Taylor_Series.md), [`03_Maxima_Minima_and_Optimization.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/03_Maxima_Minima_and_Optimization.md).
 
 | Concept / Formula | Expression | Validity Conditions / Notes |
 |---|---|---|
@@ -359,7 +359,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ### 1.4 Probability & Statistics
-> *Cross-reference*: [`../SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md`](../SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md), [`02_Random_Variables_and_Expectation.md`](../SHARED_CONCEPTS/Probability_and_Statistics/02_Random_Variables_and_Expectation.md), [`03_Standard_Distributions.md`](../SHARED_CONCEPTS/Probability_and_Statistics/03_Standard_Distributions.md).
+> *Cross-reference*: [`../SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md), [`02_Random_Variables_and_Expectation.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/02_Random_Variables_and_Expectation.md), [`03_Standard_Distributions.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/03_Standard_Distributions.md).
 
 | Concept / Formula | Expression | Validity Conditions / Notes |
 |---|---|---|
@@ -379,7 +379,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 2: Digital Logic
-> *Cross-reference*: [`../GATE_CS/Digital_Logic/01_Boolean_Algebra_and_Minimization.md`](../GATE_CS/Digital_Logic/01_Boolean_Algebra_and_Minimization.md), [`02_Combinational_Circuits.md`](../GATE_CS/Digital_Logic/02_Combinational_Circuits.md), [`03_Sequential_Circuits.md`](../GATE_CS/Digital_Logic/03_Sequential_Circuits.md), [`04_Number_Representation_and_Arithmetic.md`](../GATE_CS/Digital_Logic/04_Number_Representation_and_Arithmetic.md).
+> *Cross-reference*: [`../GATE_CS/Digital_Logic/01_Boolean_Algebra_and_Minimization.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Digital_Logic/01_Boolean_Algebra_and_Minimization.md), [`02_Combinational_Circuits.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Digital_Logic/02_Combinational_Circuits.md), [`03_Sequential_Circuits.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Digital_Logic/03_Sequential_Circuits.md), [`04_Number_Representation_and_Arithmetic.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Digital_Logic/04_Number_Representation_and_Arithmetic.md).
 
 | Concept / Formula | Expression | Validity Conditions / Units |
 |---|---|---|
@@ -401,7 +401,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 3: Computer Organization and Architecture (COA)
-> *Cross-reference*: [`../GATE_CS/COA/01_Instruction_Set_and_Addressing_Modes.md`](../GATE_CS/COA/01_Instruction_Set_and_Addressing_Modes.md), [`02_ALU_and_Control_Unit.md`](../GATE_CS/COA/02_ALU_and_Control_Unit.md), [`03_Memory_Hierarchy_and_Cache.md`](../GATE_CS/COA/03_Memory_Hierarchy_and_Cache.md), [`04_IO_Interface_and_Pipelining.md`](../GATE_CS/COA/04_IO_Interface_and_Pipelining.md).
+> *Cross-reference*: [`../GATE_CS/COA/01_Instruction_Set_and_Addressing_Modes.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/COA/01_Instruction_Set_and_Addressing_Modes.md), [`02_ALU_and_Control_Unit.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/COA/02_ALU_and_Control_Unit.md), [`03_Memory_Hierarchy_and_Cache.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/COA/03_Memory_Hierarchy_and_Cache.md), [`04_IO_Interface_and_Pipelining.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/COA/04_IO_Interface_and_Pipelining.md).
 
 | Concept / Formula | Expression | Validity Conditions / Units |
 |---|---|---|
@@ -418,7 +418,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 4: Programming and Data Structures
-> *Cross-reference*: [`../GATE_CS/Programming_and_Data_Structures/`](../GATE_CS/Programming_and_Data_Structures/), [`../SHARED_CONCEPTS/Algorithms_and_DS/`](../SHARED_CONCEPTS/Algorithms_and_DS/).
+> *Cross-reference*: [`../GATE_CS/Programming_and_Data_Structures/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/), [`../SHARED_CONCEPTS/Algorithms_and_DS/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/).
 
 | Concept / Formula | Expression | Validity Conditions / Notes |
 |---|---|---|
@@ -435,7 +435,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 5: Algorithms
-> *Cross-reference*: [`../GATE_CS/Algorithms/`](../GATE_CS/Algorithms/), [`../SHARED_CONCEPTS/Algorithms_and_DS/`](../SHARED_CONCEPTS/Algorithms_and_DS/).
+> *Cross-reference*: [`../GATE_CS/Algorithms/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_CS/Algorithms/), [`../SHARED_CONCEPTS/Algorithms_and_DS/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/).
 
 | Concept / Formula | Expression | Validity Conditions / Notes |
 |---|---|---|
@@ -449,7 +449,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 6: Theory of Computation (TOC)
-> *Cross-reference*: [`../GATE_CS/Theory_of_Computation/01_Finite_Automata_and_Regular_Languages.md`](../GATE_CS/Theory_of_Computation/01_Finite_Automata_and_Regular_Languages.md), [`02_CFG_PDA_and_CFL.md`](../GATE_CS/Theory_of_Computation/02_CFG_PDA_and_CFL.md), [`03_Turing_Machines_and_Undecidability.md`](../GATE_CS/Theory_of_Computation/03_Turing_Machines_and_Undecidability.md).
+> *Cross-reference*: [`../GATE_CS/Theory_of_Computation/01_Finite_Automata_and_Regular_Languages.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Theory_of_Computation/01_Finite_Automata_and_Regular_Languages.md), [`02_CFG_PDA_and_CFL.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Theory_of_Computation/02_CFG_PDA_and_CFL.md), [`03_Turing_Machines_and_Undecidability.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Theory_of_Computation/03_Turing_Machines_and_Undecidability.md).
 
 | Concept / Formula | Expression / Rule | Validity Conditions / Notes |
 |---|---|---|
@@ -464,7 +464,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 7: Compiler Design
-> *Cross-reference*: [`../GATE_CS/Compiler_Design/01_Lexical_Analysis_and_Parsing.md`](../GATE_CS/Compiler_Design/01_Lexical_Analysis_and_Parsing.md), [`02_SDT_Runtime_and_ICG.md`](../GATE_CS/Compiler_Design/02_SDT_Runtime_and_ICG.md), [`03_Optimization_and_Data_Flow.md`](../GATE_CS/Compiler_Design/03_Optimization_and_Data_Flow.md).
+> *Cross-reference*: [`../GATE_CS/Compiler_Design/01_Lexical_Analysis_and_Parsing.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Compiler_Design/01_Lexical_Analysis_and_Parsing.md), [`02_SDT_Runtime_and_ICG.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Compiler_Design/02_SDT_Runtime_and_ICG.md), [`03_Optimization_and_Data_Flow.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Compiler_Design/03_Optimization_and_Data_Flow.md).
 
 | Concept / Formula | Expression / Rule | Validity Conditions / Notes |
 |---|---|---|
@@ -478,7 +478,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 8: Operating Systems (OS)
-> *Cross-reference*: [`../GATE_CS/Operating_Systems/01_Processes_Threads_and_Scheduling.md`](../GATE_CS/Operating_Systems/01_Processes_Threads_and_Scheduling.md), [`02_Synchronization_and_Deadlock.md`](../GATE_CS/Operating_Systems/02_Synchronization_and_Deadlock.md), [`03_Memory_Management_and_Virtual_Memory.md`](../GATE_CS/Operating_Systems/03_Memory_Management_and_Virtual_Memory.md), [`04_File_Systems.md`](../GATE_CS/Operating_Systems/04_File_Systems.md).
+> *Cross-reference*: [`../GATE_CS/Operating_Systems/01_Processes_Threads_and_Scheduling.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Operating_Systems/01_Processes_Threads_and_Scheduling.md), [`02_Synchronization_and_Deadlock.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Operating_Systems/02_Synchronization_and_Deadlock.md), [`03_Memory_Management_and_Virtual_Memory.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Operating_Systems/03_Memory_Management_and_Virtual_Memory.md), [`04_File_Systems.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Operating_Systems/04_File_Systems.md).
 
 | Concept / Formula | Expression | Validity Conditions / Units |
 |---|---|---|
@@ -494,7 +494,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 9: Databases (DBMS)
-> *Cross-reference*: [`../SHARED_CONCEPTS/Databases/`](../SHARED_CONCEPTS/Databases/), [`../GATE_CS/Databases/01_Transactions_and_Concurrency_Control.md`](../GATE_CS/Databases/01_Transactions_and_Concurrency_Control.md).
+> *Cross-reference*: [`../SHARED_CONCEPTS/Databases/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/Databases/), [`../GATE_CS/Databases/01_Transactions_and_Concurrency_Control.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Databases/01_Transactions_and_Concurrency_Control.md).
 
 | Concept / Formula | Expression / Rule | Validity Conditions / Notes |
 |---|---|---|
@@ -508,7 +508,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 10: Computer Networks (CN)
-> *Cross-reference*: [`../GATE_CS/Computer_Networks/01_Layering_Switching_and_DLL.md`](../GATE_CS/Computer_Networks/01_Layering_Switching_and_DLL.md), [`02_Network_Layer_IPv4_and_Routing.md`](../GATE_CS/Computer_Networks/02_Network_Layer_IPv4_and_Routing.md), [`03_Transport_TCP_and_Application_DNS_HTTP.md`](../GATE_CS/Computer_Networks/03_Transport_TCP_and_Application_DNS_HTTP.md).
+> *Cross-reference*: [`../GATE_CS/Computer_Networks/01_Layering_Switching_and_DLL.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Computer_Networks/01_Layering_Switching_and_DLL.md), [`02_Network_Layer_IPv4_and_Routing.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Computer_Networks/02_Network_Layer_IPv4_and_Routing.md), [`03_Transport_TCP_and_Application_DNS_HTTP.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Computer_Networks/03_Transport_TCP_and_Application_DNS_HTTP.md).
 
 | Concept / Formula | Expression | Validity Conditions / Units |
 |---|---|---|
@@ -535,7 +535,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 # GATE DA Complete Formula Book (Exam-Ready Reference)
 
 > **Scope**: All 7 GATE Data Science & Artificial Intelligence (DA) sections, with **exact assumptions, validity conditions, and units/dimensions** for every formula.
-> **Cross-links**: Mapped to modules in [`../SHARED_CONCEPTS/`](../SHARED_CONCEPTS/), [`../GATE_DA/`](../GATE_DA/), and paired with [`../REVISION_NOTES/GATE_DA_HIGH_YIELD_REVISION.md`](../REVISION_NOTES/GATE_DA_HIGH_YIELD_REVISION.md).
+> **Cross-links**: Mapped to modules in [`../SHARED_CONCEPTS/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/), [`../GATE_DA/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_DA/), and paired with [`../REVISION_NOTES/GATE_DA_HIGH_YIELD_REVISION.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/REVISION_NOTES/GATE_DA_HIGH_YIELD_REVISION.md).
 
 ---
 
@@ -551,7 +551,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 1: Probability and Statistics
-> *Cross-reference*: [`../SHARED_CONCEPTS/Probability_and_Statistics/`](../SHARED_CONCEPTS/Probability_and_Statistics/), [`../GATE_DA/Probability_and_Statistics/01_CLT_Confidence_Intervals_and_Hypothesis_Testing.md`](../GATE_DA/Probability_and_Statistics/01_CLT_Confidence_Intervals_and_Hypothesis_Testing.md).
+> *Cross-reference*: [`../SHARED_CONCEPTS/Probability_and_Statistics/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/), [`../GATE_DA/Probability_and_Statistics/01_CLT_Confidence_Intervals_and_Hypothesis_Testing.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Probability_and_Statistics/01_CLT_Confidence_Intervals_and_Hypothesis_Testing.md).
 
 ### 1.1 Probability, Random Variables & Moments
 | Concept / Formula | Expression | Assumptions / Validity Conditions |
@@ -592,7 +592,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 2: Linear Algebra
-> *Cross-reference*: [`../SHARED_CONCEPTS/Linear_Algebra/`](../SHARED_CONCEPTS/Linear_Algebra/), [`../GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md`](../GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md).
+> *Cross-reference*: [`../SHARED_CONCEPTS/Linear_Algebra/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/), [`../GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md).
 
 | Concept / Formula | Expression | Assumptions / Validity Conditions |
 |---|---|---|
@@ -608,7 +608,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 3: Calculus and Optimization
-> *Cross-reference*: [`../SHARED_CONCEPTS/Calculus/`](../SHARED_CONCEPTS/Calculus/).
+> *Cross-reference*: [`../SHARED_CONCEPTS/Calculus/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/).
 
 | Concept / Formula | Expression | Assumptions / Validity Conditions |
 |---|---|---|
@@ -623,7 +623,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 4: Programming, Data Structures and Algorithms
-> *Cross-reference*: [`../GATE_DA/Programming_and_Algorithms/`](../GATE_DA/Programming_and_Algorithms/), [`../SHARED_CONCEPTS/Algorithms_and_DS/`](../SHARED_CONCEPTS/Algorithms_and_DS/).
+> *Cross-reference*: [`../GATE_DA/Programming_and_Algorithms/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_DA/Programming_and_Algorithms/), [`../SHARED_CONCEPTS/Algorithms_and_DS/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/).
 
 | Concept / Structure | Time Complexity (Avg / Worst) | Space / Key Invariant |
 |---|---|---|
@@ -638,12 +638,12 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 5: Database Management and Warehousing
-> *Cross-reference*: [`../SHARED_CONCEPTS/Databases/`](../SHARED_CONCEPTS/Databases/), [`../GATE_DA/Database_Management/01_Data_Transformation_and_Warehousing.md`](../GATE_DA/Database_Management/01_Data_Transformation_and_Warehousing.md).
+> *Cross-reference*: [`../SHARED_CONCEPTS/Databases/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/Databases/), [`../GATE_DA/Database_Management/01_Data_Transformation_and_Warehousing.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Database_Management/01_Data_Transformation_and_Warehousing.md).
 
 | Concept / Formula | Expression / Rule | Conditions / Notes |
 |---|---|---|
 | Relational Algebra Division ($R \div S$) | $\pi_{R-S}(R) - \pi_{R-S}((\pi_{R-S}(R) \times S) - R)$ | $S \subseteq \text{attrs}(R)$; "for all" queries |
-| Lossless Join & BCNF/3NF | Lossless iff $(R_1 \cap R_2) \to R_1$ or $R_2$; BCNF: LHS is superkey for all non-trivial FDs | See [`../SHARED_CONCEPTS/Databases/03_Normalization_and_Normal_Forms.md`](../SHARED_CONCEPTS/Databases/03_Normalization_and_Normal_Forms.md) |
+| Lossless Join & BCNF/3NF | Lossless iff $(R_1 \cap R_2) \to R_1$ or $R_2$; BCNF: LHS is superkey for all non-trivial FDs | See [`../SHARED_CONCEPTS/Databases/03_Normalization_and_Normal_Forms.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Databases/03_Normalization_and_Normal_Forms.md) |
 | Min-Max Normalization | $x' = \frac{x - \min(x)}{\max(x) - \min(x)} (new\_max - new\_min) + new\_min$ | Maps $[\min, \max] \to [new\_min, new\_max]$; sensitive to outliers |
 | Z-Score Standardization | $z = \frac{x - \mu}{\sigma}$ | Mean $0$, std dev $1$ ($\sigma > 0$) |
 | Decimal Scaling | $x' = \frac{x}{10^j}$ where $j = \min\{k : \max|x'| < 1\}$ | Preserves relative magnitudes |
@@ -653,7 +653,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 6: Machine Learning
-> *Cross-reference*: [`../GATE_DA/Machine_Learning/01_Linear_and_Logistic_Regression.md`](../GATE_DA/Machine_Learning/01_Linear_and_Logistic_Regression.md), [`02_KNN_NaiveBayes_LDA_and_SVM.md`](../GATE_DA/Machine_Learning/02_KNN_NaiveBayes_LDA_and_SVM.md), [`03_Decision_Trees_Model_Eval_and_NN.md`](../GATE_DA/Machine_Learning/03_Decision_Trees_Model_Eval_and_NN.md), [`04_Clustering_and_PCA.md`](../GATE_DA/Machine_Learning/04_Clustering_and_PCA.md).
+> *Cross-reference*: [`../GATE_DA/Machine_Learning/01_Linear_and_Logistic_Regression.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Machine_Learning/01_Linear_and_Logistic_Regression.md), [`02_KNN_NaiveBayes_LDA_and_SVM.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Machine_Learning/02_KNN_NaiveBayes_LDA_and_SVM.md), [`03_Decision_Trees_Model_Eval_and_NN.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Machine_Learning/03_Decision_Trees_Model_Eval_and_NN.md), [`04_Clustering_and_PCA.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Machine_Learning/04_Clustering_and_PCA.md).
 
 | Model / Concept | Formula | Assumptions / Validity Conditions |
 |---|---|---|
@@ -673,7 +673,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## Section 7: Artificial Intelligence
-> *Cross-reference*: [`../GATE_DA/Artificial_Intelligence/01_Search_and_Logic.md`](../GATE_DA/Artificial_Intelligence/01_Search_and_Logic.md), [`02_Reasoning_Under_Uncertainty.md`](../GATE_DA/Artificial_Intelligence/02_Reasoning_Under_Uncertainty.md).
+> *Cross-reference*: [`../GATE_DA/Artificial_Intelligence/01_Search_and_Logic.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Artificial_Intelligence/01_Search_and_Logic.md), [`02_Reasoning_Under_Uncertainty.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Artificial_Intelligence/02_Reasoning_Under_Uncertainty.md).
 
 | Concept / Formula | Expression / Rule | Assumptions / Validity Conditions |
 |---|---|---|
@@ -696,12 +696,12 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 # GATE CS High-Yield Revision Notes
 
 > **Purpose**: Rapid last-mile revision of the highest-frequency GATE CS exam traps, complexity tables, closure/decidability matrices, protocol headers, and C undefined-behavior pitfalls.
-> **Paired Formula Book**: [`../FORMULA_BOOK/GATE_CS_FORMULA_BOOK.md`](../FORMULA_BOOK/GATE_CS_FORMULA_BOOK.md)
+> **Paired Formula Book**: [`../FORMULA_BOOK/GATE_CS_FORMULA_BOOK.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/FORMULA_BOOK/GATE_CS_FORMULA_BOOK.md)
 
 ---
 
 ## 1. C Programming Undefined Behavior (UB) & Memory Traps Checklist
-> *Cross-reference*: [`../GATE_CS/Programming_and_Data_Structures/01_C_Programming_and_Pointers.md`](../GATE_CS/Programming_and_Data_Structures/01_C_Programming_and_Pointers.md)
+> *Cross-reference*: [`../GATE_CS/Programming_and_Data_Structures/01_C_Programming_and_Pointers.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/01_C_Programming_and_Pointers.md)
 
 | Trap / Pattern | Behavior in C (C99/C11) | Why GATE Tests It |
 |---|---|---|
@@ -718,7 +718,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## 2. Data Structures & Algorithms Complexity Table
-> *Cross-reference*: [`../GATE_CS/Algorithms/`](../GATE_CS/Algorithms/), [`../SHARED_CONCEPTS/Algorithms_and_DS/`](../SHARED_CONCEPTS/Algorithms_and_DS/)
+> *Cross-reference*: [`../GATE_CS/Algorithms/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_CS/Algorithms/), [`../SHARED_CONCEPTS/Algorithms_and_DS/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/)
 
 | Algorithm / Operation | Best | Average | Worst | Extra Space | Stable? | Key Caveat |
 |---|---|---|---|---|---|---|
@@ -739,7 +739,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## 3. TOC Closure & Decidability Tables
-> *Cross-reference*: [`../GATE_CS/Theory_of_Computation/`](../GATE_CS/Theory_of_Computation/)
+> *Cross-reference*: [`../GATE_CS/Theory_of_Computation/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_CS/Theory_of_Computation/)
 
 ### 3.1 Closure Properties (`Y` = Closed, `N` = Not Closed)
 | Operation | Regular | DCFL | CFL | CSL | Recursive (Decidable) | RE (Semi-Decidable) |
@@ -771,7 +771,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## 4. Computer Networks: Protocol Headers & High-Yield Traps
-> *Cross-reference*: [`../GATE_CS/Computer_Networks/`](../GATE_CS/Computer_Networks/)
+> *Cross-reference*: [`../GATE_CS/Computer_Networks/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_CS/Computer_Networks/)
 
 | Protocol | Header Size | Key Fields & Exam Traps |
 |---|---|---|
@@ -808,12 +808,12 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 # GATE DA High-Yield Revision Notes
 
 > **Purpose**: Rapid last-mile revision of GATE Data Science & Artificial Intelligence (DA) distributions, matrix taxonomy, ML model comparisons, AI search/inference tables, and common exam traps.
-> **Paired Formula Book**: [`../FORMULA_BOOK/GATE_DA_FORMULA_BOOK.md`](../FORMULA_BOOK/GATE_DA_FORMULA_BOOK.md)
+> **Paired Formula Book**: [`../FORMULA_BOOK/GATE_DA_FORMULA_BOOK.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/FORMULA_BOOK/GATE_DA_FORMULA_BOOK.md)
 
 ---
 
 ## 1. Probability Distribution Summary Table
-> *Cross-reference*: [`../SHARED_CONCEPTS/Probability_and_Statistics/03_Standard_Distributions.md`](../SHARED_CONCEPTS/Probability_and_Statistics/03_Standard_Distributions.md), [`../GATE_DA/Probability_and_Statistics/01_CLT_Confidence_Intervals_and_Hypothesis_Testing.md`](../GATE_DA/Probability_and_Statistics/01_CLT_Confidence_Intervals_and_Hypothesis_Testing.md)
+> *Cross-reference*: [`../SHARED_CONCEPTS/Probability_and_Statistics/03_Standard_Distributions.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/03_Standard_Distributions.md), [`../GATE_DA/Probability_and_Statistics/01_CLT_Confidence_Intervals_and_Hypothesis_Testing.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Probability_and_Statistics/01_CLT_Confidence_Intervals_and_Hypothesis_Testing.md)
 
 | Distribution | Type | Support | Mean | Variance | Key Property / Relationship |
 |---|---|---|---|---|---|
@@ -830,7 +830,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## 2. Matrix Properties & Taxonomy Table
-> *Cross-reference*: [`../SHARED_CONCEPTS/Linear_Algebra/`](../SHARED_CONCEPTS/Linear_Algebra/), [`../GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md`](../GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md)
+> *Cross-reference*: [`../SHARED_CONCEPTS/Linear_Algebra/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/), [`../GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md)
 
 | Matrix Type | Defining Condition | Eigenvalues $\lambda$ | Diagonalizable? | Determinant / Invertibility |
 |---|---|---|---|---|
@@ -846,7 +846,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## 3. Machine Learning: Bias–Variance & Algorithm Comparison
-> *Cross-reference*: [`../GATE_DA/Machine_Learning/`](../GATE_DA/Machine_Learning/)
+> *Cross-reference*: [`../GATE_DA/Machine_Learning/`](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/GATE_DA/Machine_Learning/)
 
 | Algorithm | Parametric? | Decision Boundary | Needs Feature Scaling? | Bias / Variance Profile | Key Exam Notes |
 |---|---|---|---|---|---|
@@ -866,7 +866,7 @@ This library is designed for a **2nd-year B.Tech CS + IITM BS Data Science stude
 ---
 
 ## 4. Artificial Intelligence: Search & Inference Comparison
-> *Cross-reference*: [`../GATE_DA/Artificial_Intelligence/01_Search_and_Logic.md`](../GATE_DA/Artificial_Intelligence/01_Search_and_Logic.md), [`02_Reasoning_Under_Uncertainty.md`](../GATE_DA/Artificial_Intelligence/02_Reasoning_Under_Uncertainty.md)
+> *Cross-reference*: [`../GATE_DA/Artificial_Intelligence/01_Search_and_Logic.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Artificial_Intelligence/01_Search_and_Logic.md), [`02_Reasoning_Under_Uncertainty.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Artificial_Intelligence/02_Reasoning_Under_Uncertainty.md)
 
 ### 4.1 Search Algorithms ($b$: branching factor, $d$: shallowest goal depth, $m$: max depth, $C^*$: optimal cost, $\epsilon$: min step cost)
 | Algorithm | Complete? | Optimal? | Time Complexity | Space Complexity |
@@ -1409,7 +1409,7 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
   > *"conditional expectation and variance, mean, median, mode and standard deviation, correlation, and covariance,"*
 
 ### Prerequisites
-- [Module 01: Probability Axioms & Bayes' Theorem](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md) (`CS-EM-PS-001`, `DA-PS-001`, `DA-PS-002`).
+- [Module 01: Probability Axioms & Bayes' Theorem](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md) (`CS-EM-PS-001`, `DA-PS-001`, `DA-PS-002`).
 - Single-variable calculus (differentiation and definite/improper integration for continuous RVs).
 
 ### Related CS vs. DA Topics & Depth Distinction
@@ -1795,8 +1795,8 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
   *(Note: The official GATE DA syllabus text lists `Poisson` inside the `DA-PS-005` sentence alongside continuous distributions. Mathematically, the **Poisson distribution is strictly a discrete distribution** supported on $\{0, 1, 2, \dots\}$; we treat it accurately as discrete below while noting its close relationship to the continuous Exponential distribution.)*
 
 ### Prerequisites
-- [Module 01: Probability Axioms & Bayes' Theorem](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md)
-- [Module 02: Random Variables, Expectation & Variance](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/02_Random_Variables_and_Expectation.md)
+- [Module 01: Probability Axioms & Bayes' Theorem](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md)
+- [Module 02: Random Variables, Expectation & Variance](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/02_Random_Variables_and_Expectation.md)
 
 ### Related CS vs. DA Topics & Depth Distinction
 | Distribution / Topic | GATE CS Emphasis | GATE DA Emphasis |
@@ -2198,14 +2198,14 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 
 ### Prerequisites
 - Basic high-school algebra, simultaneous equations, and sigma ($\sum$) notation.
-- For **DA** students: [01_Vector_Spaces_and_Subspaces.md](../../GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md) (`DA-LA-001` — linear independence, subspaces, basis, dimension).
+- For **DA** students: [01_Vector_Spaces_and_Subspaces.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md) (`DA-LA-001` — linear independence, subspaces, basis, dimension).
 
 ### Related CS vs. DA Topics & Depth Distinction
 | Aspect | GATE CS (`CS-EM-LA-001`) | GATE DA (`DA-LA-002`) |
 | :--- | :--- | :--- |
 | **Core Focus** | Matrix algebra, determinant properties, cofactor/adjugate inverse, rank via row echelon form, rank inequalities. | All CS core topics **plus** geometric/statistical matrices: orthogonal, projection, idempotent, and partitioned (block) matrices, plus quadratic forms & definiteness. |
 | **Typical Question Style** | Algebraic manipulation of $\det(A)$, $\text{rank}(AB)$, parameter $k$ for singularity/rank drop, inverse properties. | Identifying properties of $P = A(A^TA)^{-1}A^T$, checking positive definiteness of $x^TAx$, Schur complement of block matrices, trace/rank of idempotent matrices. |
-| **Downstream Links** | [02_Systems_of_Linear_Equations.md](./02_Systems_of_Linear_Equations.md), [03_Eigenvalues_and_Eigenvectors.md](./03_Eigenvalues_and_Eigenvectors.md), Graph adjacency matrices. | Linear regression (projection matrix $H$), PCA & covariance matrices (PSD quadratic forms), Gaussian distributions ($\Sigma^{-1}$). |
+| **Downstream Links** | [02_Systems_of_Linear_Equations.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/02_Systems_of_Linear_Equations.md), [03_Eigenvalues_and_Eigenvectors.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/03_Eigenvalues_and_Eigenvectors.md), Graph adjacency matrices. | Linear regression (projection matrix $H$), PCA & covariance matrices (PSD quadratic forms), Gaussian distributions ($\Sigma^{-1}$). |
 
 ---
 
@@ -2642,15 +2642,15 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 - **GATE DA (`DA-LA-003`)**: *"systems of linear equations and solutions; Gaussian elimination;"*
 
 ### Prerequisites
-- [01_Matrices_Determinants_Rank.md](./01_Matrices_Determinants_Rank.md) (`CS-EM-LA-001`, `DA-LA-002` — matrix multiplication, rank, determinants).
-- For **DA**: [01_Vector_Spaces_and_Subspaces.md](../../GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md) (`DA-LA-001` — linear combinations, span, null space, column space).
+- [01_Matrices_Determinants_Rank.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/01_Matrices_Determinants_Rank.md) (`CS-EM-LA-001`, `DA-LA-002` — matrix multiplication, rank, determinants).
+- For **DA**: [01_Vector_Spaces_and_Subspaces.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_DA/Linear_Algebra/01_Vector_Spaces_and_Subspaces.md) (`DA-LA-001` — linear combinations, span, null space, column space).
 
 ### Related CS vs. DA Topics & Depth Distinction
 | Aspect | GATE CS (`CS-EM-LA-002`) | GATE DA (`DA-LA-003`) |
 | :--- | :--- | :--- |
 | **Core Focus** | Rouché–Capelli consistency conditions, homogeneous vs. non-homogeneous systems, parameter $k$ for no/unique/infinite solutions, Gaussian elimination. | All CS core topics **plus** geometric interpretation ($b \in \text{Col}(A)$, solution set as affine subspace $x_p + \text{Null}(A)$), and **least-squares** solutions $A^T A \hat{x} = A^T b$ when $Ax = b$ is inconsistent. |
 | **Typical Question Style** | "For what values of $\alpha, \beta$ does the system have infinitely many solutions?" or "Dimension of solution space of $Ax = 0$." | Identifying free vs. pivot variables, rank-nullity applications, projecting $b$ onto $\text{Col}(A)$ for overdetermined systems ($m > n$). |
-| **Downstream Links** | [04_Matrix_Decompositions_LU_SVD.md](./04_Matrix_Decompositions_LU_SVD.md) (LU solves $Ax=b$ in $O(n^2)$). | Linear Regression (Normal Equations), Pseudoinverse $A^+ b$ via SVD. |
+| **Downstream Links** | [04_Matrix_Decompositions_LU_SVD.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/04_Matrix_Decompositions_LU_SVD.md) (LU solves $Ax=b$ in $O(n^2)$). | Linear Regression (Normal Equations), Pseudoinverse $A^+ b$ via SVD. |
 
 ---
 
@@ -2995,15 +2995,15 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 - **GATE DA (`DA-LA-005`)**: *"eigenvalues and eigenvectors,"*
 
 ### Prerequisites
-- [01_Matrices_Determinants_Rank.md](./01_Matrices_Determinants_Rank.md) (`CS-EM-LA-001`, `DA-LA-002` — determinants, trace, rank, orthogonal/symmetric/idempotent matrices, quadratic forms).
-- [02_Systems_of_Linear_Equations.md](./02_Systems_of_Linear_Equations.md) (`CS-EM-LA-002`, `DA-LA-003` — homogeneous systems $Ax=0$, null space).
+- [01_Matrices_Determinants_Rank.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/01_Matrices_Determinants_Rank.md) (`CS-EM-LA-001`, `DA-LA-002` — determinants, trace, rank, orthogonal/symmetric/idempotent matrices, quadratic forms).
+- [02_Systems_of_Linear_Equations.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/02_Systems_of_Linear_Equations.md) (`CS-EM-LA-002`, `DA-LA-003` — homogeneous systems $Ax=0$, null space).
 
 ### Related CS vs. DA Topics & Depth Distinction
 | Aspect | GATE CS (`CS-EM-LA-003`) | GATE DA (`DA-LA-005`) |
 | :--- | :--- | :--- |
 | **Core Focus** | Characteristic polynomial, $\text{tr}(A) = \sum \lambda_i$, $\det(A) = \prod \lambda_i$, eigenvalues of $A^k, A^{-1}, f(A)$, AM vs. GM, Cayley–Hamilton Theorem, diagonalizability. | All CS core topics **plus** **Spectral Theorem** ($A = Q\Lambda Q^T$ for real symmetric matrices), eigenvalues of special matrices (orthogonal, projection, PSD/PD), **Rayleigh quotient**, and **PCA** (eigenvectors of covariance matrix). |
 | **Typical Question Style** | Finding $\lambda$ of $A^3 + 2A + I$, using $\sum \lambda_i = \text{tr}(A)$ to find missing eigenvalue, checking if $A$ is diagonalizable, rank-1 matrix eigenvalues. | Orthogonal diagonalization, connecting $\lambda_i > 0$ to positive definiteness, variance maximization via Rayleigh quotient, $A^T A$ eigenvalues for SVD. |
-| **Downstream Links** | Markov chains (steady state $\lambda = 1$), PageRank, Graph Spectra, Recurrences ($A^k$). | [04_Matrix_Decompositions_LU_SVD.md](./04_Matrix_Decompositions_LU_SVD.md) (SVD via $A^TA$), PCA, Ridge Regression. |
+| **Downstream Links** | Markov chains (steady state $\lambda = 1$), PageRank, Graph Spectra, Recurrences ($A^k$). | [04_Matrix_Decompositions_LU_SVD.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/04_Matrix_Decompositions_LU_SVD.md) (SVD via $A^TA$), PCA, Ridge Regression. |
 
 ---
 
@@ -3345,8 +3345,8 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 - **GATE DA (`DA-LA-006`)**: *"LU decomposition, singular value decomposition."*
 
 ### Prerequisites
-- [02_Systems_of_Linear_Equations.md](./02_Systems_of_Linear_Equations.md) (`CS-EM-LA-002`, `DA-LA-003` — Gaussian elimination, row operations).
-- [03_Eigenvalues_and_Eigenvectors.md](./03_Eigenvalues_and_Eigenvectors.md) (`CS-EM-LA-003`, `DA-LA-005` — Spectral Theorem $A = Q\Lambda Q^T$, orthogonal matrices).
+- [02_Systems_of_Linear_Equations.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/02_Systems_of_Linear_Equations.md) (`CS-EM-LA-002`, `DA-LA-003` — Gaussian elimination, row operations).
+- [03_Eigenvalues_and_Eigenvectors.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Linear_Algebra/03_Eigenvalues_and_Eigenvectors.md) (`CS-EM-LA-003`, `DA-LA-005` — Spectral Theorem $A = Q\Lambda Q^T$, orthogonal matrices).
 
 ### Related CS vs. DA Topics & Depth Distinction
 | Aspect | GATE CS (`CS-EM-LA-004`) | GATE DA (`DA-LA-006`) |
@@ -4114,7 +4114,7 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 - `DA-CO-002` — Taylor Series & Approximations
 
 ### Prerequisites
-- [`01_Limits_Continuity_Differentiability.md`](01_Limits_Continuity_Differentiability.md) (`CS-EM-CA-001`, `DA-CO-001`): Continuity on $[a,b]$, differentiability on $(a,b)$, Extreme Value Theorem (EVT), higher-order derivatives.
+- [`01_Limits_Continuity_Differentiability.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/01_Limits_Continuity_Differentiability.md) (`CS-EM-CA-001`, `DA-CO-001`): Continuity on $[a,b]$, differentiability on $(a,b)$, Extreme Value Theorem (EVT), higher-order derivatives.
 
 ### Related CS vs DA Topics (Depth & Style Distinction)
 | Aspect | GATE CS Emphasis (`CS-EM-CA-002`) | GATE DA Emphasis (`DA-CO-002`) |
@@ -4478,8 +4478,8 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 - `DA-CO-003` — Maxima, Minima & Single-Variable Optimization (Convexity, Gradient Descent Intuition)
 
 ### Prerequisites
-- [`01_Limits_Continuity_Differentiability.md`](01_Limits_Continuity_Differentiability.md) (`CS-EM-CA-001`, `DA-CO-001`)
-- [`02_Mean_Value_Theorem_and_Taylor_Series.md`](02_Mean_Value_Theorem_and_Taylor_Series.md) (`CS-EM-CA-002`, `DA-CO-002`)
+- [`01_Limits_Continuity_Differentiability.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/01_Limits_Continuity_Differentiability.md) (`CS-EM-CA-001`, `DA-CO-001`)
+- [`02_Mean_Value_Theorem_and_Taylor_Series.md`](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Calculus/02_Mean_Value_Theorem_and_Taylor_Series.md) (`CS-EM-CA-002`, `DA-CO-002`)
 
 ### Related CS vs DA Topics (Depth & Style Distinction)
 | Aspect | GATE CS Emphasis (`CS-EM-CA-003`) | GATE DA Emphasis (`DA-CO-003`) |
@@ -14774,8 +14774,8 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
   - High-school algebra and basic logical reasoning.
 - **Related CS/DA Topics**:
   - **GATE CS**:
-    - [02. Recursion](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/02_Recursion.md) (`CS-PDS-002`) — builds directly on C's stack frame, parameter passing, and `static` storage class.
-    - [03. Arrays, Stacks, Queues, and Linked Lists](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/03_Arrays_Stacks_Queues_LinkedLists.md) (`CS-PDS-003`) — applies pointer arithmetic and `struct` pointers to linear data structures.
+    - [02. Recursion](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/02_Recursion.md) (`CS-PDS-002`) — builds directly on C's stack frame, parameter passing, and `static` storage class.
+    - [03. Arrays, Stacks, Queues, and Linked Lists](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/03_Arrays_Stacks_Queues_LinkedLists.md) (`CS-PDS-003`) — applies pointer arithmetic and `struct` pointers to linear data structures.
     - **Compiler Design & COA**: Activation records, linkage, alignment/padding, and memory hierarchy.
   - **GATE DA**: GATE DA tests Python (`DA-PDA-001`) rather than C. While GATE CS focuses on explicit memory addresses, pointer arithmetic, static typing, and undefined behavior in C, GATE DA focuses on Python's object-reference model, dynamic typing, and scoping.
 
@@ -15264,7 +15264,7 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 4. **`10`** — `a = 1` (`c=1`), `b = 3` (`c=3`), `d = 6` (`c=6`). `1 + 3 + 6 = 10`.
 5. **`4`** — `struct A`: `x`(0), pad(1..3), `y`(4..7), `z`(8..9), trailing pad(10..11) $\implies 12$. `struct B`: `y`(0..3), `z`(4..5), `x`(6), trailing pad(7) $\implies 8$. $12 - 8 = 4$.
 
-- **Mastery Criteria**: Score $\ge 8/10$ without notes to proceed to [02. Recursion](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/02_Recursion.md).
+- **Mastery Criteria**: Score $\ge 8/10$ without notes to proceed to [02. Recursion](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/02_Recursion.md).
 
 
 
@@ -15288,7 +15288,7 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
   > *"Recursion."*
 - **Unique Syllabus ID**: `CS-PDS-002`
 - **Prerequisites**:
-  - [01. C Programming, Pointers, and Memory Model](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/01_C_Programming_and_Pointers.md) (`CS-PDS-001`) — functions, local `auto` vs `static` variables, pointers, and memory segments.
+  - [01. C Programming, Pointers, and Memory Model](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/01_C_Programming_and_Pointers.md) (`CS-PDS-001`) — functions, local `auto` vs `static` variables, pointers, and memory segments.
 - **Related CS/DA Topics**:
   - **GATE CS**:
     - **Algorithms**: Divide-and-Conquer, Recurrence Relations (Master Theorem, Recursion Tree), Dynamic Programming (memoization of overlapping recursive subproblems).
@@ -15652,7 +15652,7 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 4. **(B), (C)** — In (A), multiplication by `n` happens after `f(n-1)` returns; in (D), `printf` happens after `f(n-1)` returns.
 5. **`15`** — `foo(1)=1`, `foo(2)=2`, `foo(3)=5`, `foo(4)=15`.
 
-- **Mastery Criteria**: Score $\ge 8/10$ without notes to proceed to [03. Arrays, Stacks, Queues, and Linked Lists](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/03_Arrays_Stacks_Queues_LinkedLists.md).
+- **Mastery Criteria**: Score $\ge 8/10$ without notes to proceed to [03. Arrays, Stacks, Queues, and Linked Lists](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/03_Arrays_Stacks_Queues_LinkedLists.md).
 
 
 
@@ -15676,9 +15676,9 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
   > *"Arrays, stacks, queues, linked lists, trees, binary search trees, binary heaps, graphs."*
 - **Unique Syllabus ID**: `CS-PDS-003` (Arrays & Strings: Row/Column Major, Pointer Arithmetic, and C-level Linear DS implementation)
 - **Prerequisites**:
-  - [01. C Programming, Pointers, and Memory Model](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/01_C_Programming_and_Pointers.md) (`CS-PDS-001`) — pointer arithmetic, array decay, `malloc`/`free`, `struct`.
+  - [01. C Programming, Pointers, and Memory Model](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/01_C_Programming_and_Pointers.md) (`CS-PDS-001`) — pointer arithmetic, array decay, `malloc`/`free`, `struct`.
 - **Related CS/DA Topics**:
-  - **Shared Concept Module (ADT & Algorithmic Depth)**: [01. Linear Data Structures: Arrays, Stacks, Queues, and Linked Lists](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md) (`SHARED-ADS-SQ`, `SHARED-ADS-LL`) — covers Stack applications (infix/postfix, parentheses), Circular Queue modular arithmetic, Queue-using-2-Stacks, Floyd's cycle detection, and ADT complexities for both CS and DA.
+  - **Shared Concept Module (ADT & Algorithmic Depth)**: [01. Linear Data Structures: Arrays, Stacks, Queues, and Linked Lists](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md) (`SHARED-ADS-SQ`, `SHARED-ADS-LL`) — covers Stack applications (infix/postfix, parentheses), Circular Queue modular arithmetic, Queue-using-2-Stacks, Floyd's cycle detection, and ADT complexities for both CS and DA.
   - **CS-Specific Depth Here**: Memory address calculation in 1D/2D/3D arrays (Row-Major vs. Column-Major with arbitrary lower bounds), C 2D array pointer decay (`int (*)[C]` vs `int **`), null-terminated C strings (`'\0'`), and C `struct`-based pointer manipulation (`struct Node **head`).
 
 ---
@@ -15741,7 +15741,7 @@ $$a[i][j] \equiv *(a[i] + j) \equiv *(*(a + i) + j) \equiv ((int *)a)[i \times C
 
 ### 3. C Implementation Nuances for Stacks, Queues, and Linked Lists
 
-> **ADT & Algorithm Reference**: For full coverage of Stack applications (Infix-to-Postfix, Postfix Evaluation), Circular Queue `(rear + 1) % N`, Queue-using-2-Stacks, and Floyd's Cycle Detection, see [01. Linear Data Structures](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md).
+> **ADT & Algorithm Reference**: For full coverage of Stack applications (Infix-to-Postfix, Postfix Evaluation), Circular Queue `(rear + 1) % N`, Queue-using-2-Stacks, and Floyd's Cycle Detection, see [01. Linear Data Structures](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md).
 
 Here we focus on **C pointer implementation traps** tested in GATE CS:
 
@@ -15960,7 +15960,7 @@ A circular queue is implemented using an array of size `8` (`0..7`), with `front
 4. **(A), (B), (C), (D)** — All four evaluate to `a[2][3]` (`*a` has type `int *` pointing to `a[0][0]`, so `*a + 15` points to `a[2][3]`).
 5. **(D)** — `'G','A','T','E','\0','C','S'` plus the implicit trailing `'\0'` = `8` bytes (`strlen` would return `4`, `sizeof` counts the entire array).
 
-- **Mastery Criteria**: Score $\ge 8/10$ without notes before moving to [01. Linear Data Structures (ADT & Algorithms)](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md).
+- **Mastery Criteria**: Score $\ge 8/10$ without notes before moving to [01. Linear Data Structures (ADT & Algorithms)](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md).
 
 
 
@@ -18001,7 +18001,7 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 | `CS-TOC-005` | Pushdown Automata (DPDA, NPDA) & CFL Pumping Lemma/Closure | 7-tuple PDA, acceptance by final state vs. empty stack, DPDA vs. NPDA, DCFL vs. UCFL vs. CFL, CFL Pumping Lemma, CYK, closure & decision tables |
 
 ### Prerequisites
-- **[Finite Automata and Regular Languages](./01_Finite_Automata_and_Regular_Languages.md)** (`CS-TOC-001`–`CS-TOC-003`): Alphabets, strings, closure properties, Pumping Lemma structure, Pigeonhole Principle.
+- **[Finite Automata and Regular Languages](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Theory_of_Computation/01_Finite_Automata_and_Regular_Languages.md)** (`CS-TOC-001`–`CS-TOC-003`): Alphabets, strings, closure properties, Pumping Lemma structure, Pigeonhole Principle.
 - **Trees and Recursion** (Discrete Math / Data Structures): Parse trees, tree height vs. number of leaves.
 
 ### Related CS/DA Topics
@@ -18481,8 +18481,8 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 | `CS-TOC-006` | Turing Machines, Recursively Enumerable Languages, Decidability & Rice's Theorem | 7-tuple TM, variants & equivalence (multi-tape, NTM, 2-stack PDA, LBA), Chomsky hierarchy, Recursive vs. RE vs. co-RE, countability & diagonalization, $A_{\text{TM}}$ & Halting Problem, mapping reductions, Rice's theorem, master decidability table |
 
 ### Prerequisites
-- **[Finite Automata and Regular Languages](./01_Finite_Automata_and_Regular_Languages.md)** (`CS-TOC-001`–`CS-TOC-003`)
-- **[CFG, PDA, and CFL](./02_CFG_PDA_and_CFL.md)** (`CS-TOC-004`–`CS-TOC-005`)
+- **[Finite Automata and Regular Languages](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Theory_of_Computation/01_Finite_Automata_and_Regular_Languages.md)** (`CS-TOC-001`–`CS-TOC-003`)
+- **[CFG, PDA, and CFL](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Theory_of_Computation/02_CFG_PDA_and_CFL.md)** (`CS-TOC-004`–`CS-TOC-005`)
 - **Countability & Diagonalization** (Discrete Math): Bijections, countable vs. uncountable sets, Cantor's theorem.
 
 ### Related CS/DA Topics
@@ -18953,7 +18953,7 @@ And **(B)** is completely accurate: Recursive languages are NOT closed under gen
   - `CS-TOC-004`: Context-Free Grammars (CFGs), Derivations, Parse Trees, Ambiguity
 - **Related CS/DA Topics**:
   - *Theory of Computation (`CS-TOC-002`, `CS-TOC-004`)*: TOC studies regular languages and context-free languages as abstract mathematical sets (membership, closure, decidability). Compiler Design turns those formalisms into deterministic, linear-time **scanners** (DFAs with maximal munch) and **parsers** (`LL(1)`, `LR(1)` pushdown transducers) that also build parse trees and trigger semantic actions.
-  - *Next Module*: [02_SDT_Runtime_and_ICG.md](./02_SDT_Runtime_and_ICG.md) (`CS-CD-003` Syntax-Directed Translation).
+  - *Next Module*: [02_SDT_Runtime_and_ICG.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Compiler_Design/02_SDT_Runtime_and_ICG.md) (`CS-CD-003` Syntax-Directed Translation).
   - *Note*: Compiler Design is exclusive to **GATE CS** (not in GATE DA).
 
 ---
@@ -19527,11 +19527,11 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
   - `CS-CD-004`: Runtime Environments (Activation Records, Static/Dynamic Scoping, Parameter Passing)
   - `CS-CD-005`: Intermediate Code Generation (Three-Address Code, DAGs, SSA)
 - **Prerequisites**:
-  - `CS-CD-002`: [01_Lexical_Analysis_and_Parsing.md](./01_Lexical_Analysis_and_Parsing.md) (Top-down `LL(1)` and bottom-up `LR` parsing)
+  - `CS-CD-002`: [01_Lexical_Analysis_and_Parsing.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Compiler_Design/01_Lexical_Analysis_and_Parsing.md) (Top-down `LL(1)` and bottom-up `LR` parsing)
   - `CS-PDS-002`: Stacks, Recursion, Trees, and Graph Traversals
 - **Related CS/DA Topics**:
   - *Computer Organization & Architecture*: Procedure call conventions, stack pointer (`SP`), frame pointer (`FP`), register conventions.
-  - *Next Module*: [03_Optimization_and_Data_Flow.md](./03_Optimization_and_Data_Flow.md) (`CS-CD-006` Local Optimization & Data Flow Analysis operates directly on Three-Address Code and CFGs built here).
+  - *Next Module*: [03_Optimization_and_Data_Flow.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Compiler_Design/03_Optimization_and_Data_Flow.md) (`CS-CD-006` Local Optimization & Data Flow Analysis operates directly on Three-Address Code and CFGs built here).
   - *Note*: Compiler Design is exclusive to **GATE CS**.
 
 ---
@@ -20012,7 +20012,7 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 - **Unique Syllabus ID**:
   - `CS-CD-006`: Local Optimization & Data Flow Analysis (Constant Propagation, Liveness, CSE, Reaching Definitions)
 - **Prerequisites**:
-  - `CS-CD-005`: [02_SDT_Runtime_and_ICG.md](./02_SDT_Runtime_and_ICG.md) (Three-Address Code, DAGs, SSA)
+  - `CS-CD-005`: [02_SDT_Runtime_and_ICG.md](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GATE_CS/Compiler_Design/02_SDT_Runtime_and_ICG.md) (Three-Address Code, DAGs, SSA)
   - `CS-DM-002` / `CS-AL-004`: Partial Orders, Lattices, Directed Graphs, BFS/DFS
 - **Related CS/DA Topics**:
   - *Graph Algorithms*: Dominators, DFS back-edges, topological order.
@@ -28468,7 +28468,7 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 ### Related CS/DA Topics
 - **General Aptitude Weightage**: In both **GATE CS** and **GATE DA**, General Aptitude (GA) carries **15 marks** (5 questions of 1 mark + 5 questions of 2 marks = 10 questions total). Verbal Aptitude typically accounts for **4–6 marks** (2–3 questions).
 - **CS vs DA Style**: There is no syllabus difference between CS and DA for Verbal Aptitude. However, recent GATE papers often embed vocabulary, reading comprehension, or sentence-completion questions inside **scientific, algorithmic, or data-science contexts** (e.g., interpreting statements about experiments, causality, or logical claims).
-- **Connection to Technical Subjects**: Precision with quantifiers, negation, conditionals, and logical connectives directly supports [Propositional & First-Order Logic](../SHARED_CONCEPTS/) and [Analytical Aptitude](./02_Quantitative_and_Analytical_Aptitude.md).
+- **Connection to Technical Subjects**: Precision with quantifiers, negation, conditionals, and logical connectives directly supports [Propositional & First-Order Logic](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/) and [Analytical Aptitude](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/GENERAL_APTITUDE/02_Quantitative_and_Analytical_Aptitude.md).
 
 ---
 
@@ -28989,7 +28989,7 @@ Order the sentences (1–4) into a logical paragraph (enter 4 digits):
 
 ### Prerequisites
 - Basic arithmetic (fractions, decimals, linear/quadratic equations).
-- For deeper Probability & Statistics (DA/CS core): see [Probability and Statistics](../SHARED_CONCEPTS/).
+- For deeper Probability & Statistics (DA/CS core): see [Probability and Statistics](https://github.com/BezaleelPaul/GATE/tree/main/GATE_COMPLETE/SHARED_CONCEPTS/).
 
 ### Related CS/DA Topics
 - **CS vs DA Depth**: In **GATE GA**, Quantitative & Analytical Aptitude tests **fast, accurate estimation and reasoning** (typically 7–9 marks out of 15). Technical sections in CS (Discrete Math, Engineering Math) and DA (Probability, Linear Algebra, Calculus) go much deeper into formal proofs and distributions, whereas GA focuses on **multi-step word problems, DI reading traps, elementary counting, mensuration, and deductive puzzles**.
@@ -39536,7 +39536,7 @@ def make_funcs():
     return funcs
 
 fs = make_funcs()
-print([fs[0](1), fs[1](2), fs[2](3)])
+print([fs[0](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/ORIGINAL_PRACTICE/DA/1), fs[1](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/ORIGINAL_PRACTICE/DA/2), fs[2](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/ORIGINAL_PRACTICE/DA/3)])
 ```
 - (A) `[1, 3, 5]`
 - (B) `[3, 4, 5]`
@@ -39704,9 +39704,9 @@ $$\frac{\partial L}{\partial w_1} + \frac{\partial L}{\partial w_2}$$
 **Step-by-step trace:**
 1. On each iteration `i` (`0, 1, 2`), Python executes `def f(x, acc=[]):`, creating a **distinct function object** with its own fresh default list `acc`.
 2. However, `i` inside `f`'s body is a **closure variable** resolved via late binding when `f` is *called*, at which point the loop has finished and `i == 2`.
-3. `fs[0](1)` appends `1 + 2 = 3` to `fs[0]`'s `acc` $\implies$ `sum([3]) = 3`.
-4. `fs[1](2)` appends `2 + 2 = 4` to `fs[1]`'s `acc` $\implies$ `sum([4]) = 4`.
-5. `fs[2](3)` appends `3 + 2 = 5` to `fs[2]`'s `acc` $\implies$ `sum([5]) = 5`.
+3. `fs[0](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/ORIGINAL_PRACTICE/DA/1)` appends `1 + 2 = 3` to `fs[0]`'s `acc` $\implies$ `sum([3]) = 3`.
+4. `fs[1](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/ORIGINAL_PRACTICE/DA/2)` appends `2 + 2 = 4` to `fs[1]`'s `acc` $\implies$ `sum([4]) = 4`.
+5. `fs[2](https://github.com/BezaleelPaul/GATE/blob/main/GATE_COMPLETE/ORIGINAL_PRACTICE/DA/3)` appends `3 + 2 = 5` to `fs[2]`'s `acc` $\implies$ `sum([5]) = 5`.
 **Distractor Analysis:**
 - **(A)** assumes early binding of `i` (`0, 1, 2`).
 - **(C)** is the classic trap assuming all three functions share the *same* `acc` list (which only happens if `f` is defined once and called multiple times, not redefined per loop iteration).

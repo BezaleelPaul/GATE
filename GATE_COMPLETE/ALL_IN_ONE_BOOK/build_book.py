@@ -15,8 +15,9 @@ import tempfile
 from pathlib import Path
 import markdown
 
-ROOT = Path("/home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE")
+ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "ALL_IN_ONE_BOOK"
+REPO_URL = "https://github.com/BezaleelPaul/GATE"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 PARTS = [
@@ -132,6 +133,36 @@ PARTS = [
 
 def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def rewrite_outbound_links(raw: str, source_rel: str) -> str:
+    """Point chapter-relative links at the GitHub repo, since the compiled book
+    lives in a different directory than its sources and would otherwise resolve
+    `../GATE_CS/...`-style paths against ALL_IN_ONE_BOOK/."""
+    source_dir = (ROOT / source_rel).parent
+
+    def repl(match: re.Match) -> str:
+        target = match.group(1)
+        if (not target) or target.startswith(("#", "http://", "https://", "mailto:")):
+            return match.group(0)
+        path_part, _, anchor = target.partition("#")
+        if not path_part:
+            return match.group(0)
+        resolved = (source_dir / path_part).resolve()
+        try:
+            rel = resolved.relative_to(ROOT.parent)
+        except ValueError:
+            return match.group(0)
+        kind = "tree" if path_part.endswith("/") else "blob"
+        url = f"{REPO_URL}/{kind}/main/{rel.as_posix()}"
+        if path_part.endswith("/") and not url.endswith("/"):
+            url += "/"
+        if anchor:
+            url += f"#{anchor}"
+        return f"]({url})"
+
+    return re.sub(r"\]\(([^)]+)\)", repl, raw)
+
 
 def convert_md_preserving_math(
     raw_text: str,
@@ -251,6 +282,7 @@ for part_idx, (part_title, part_desc, rel_paths) in enumerate(PARTS, 1):
             continue
         chapter_num += 1
         raw = p.read_text(encoding="utf-8")
+        raw = rewrite_outbound_links(raw, rel)
         first_h1 = next((line.lstrip("# ").strip() for line in raw.splitlines() if line.startswith("# ")), p.stem)
         # Strip duplicate leading H1 from body so our styled chapter opener displays it cleanly
         body_without_first_h1 = re.sub(r"^#\s+.*?\n+", "", raw, count=1)

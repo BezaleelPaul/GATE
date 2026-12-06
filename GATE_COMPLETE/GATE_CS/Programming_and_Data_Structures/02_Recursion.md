@@ -12,7 +12,7 @@
   > *"Recursion."*
 - **Unique Syllabus ID**: `CS-PDS-002`
 - **Prerequisites**:
-  - [01. C Programming, Pointers, and Memory Model](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/01_C_Programming_and_Pointers.md) (`CS-PDS-001`) — functions, local `auto` vs `static` variables, pointers, and memory segments.
+  - [01. C Programming, Pointers, and Memory Model](01_C_Programming_and_Pointers.md) (`CS-PDS-001`) — functions, local `auto` vs `static` variables, pointers, and memory segments.
 - **Related CS/DA Topics**:
   - **GATE CS**:
     - **Algorithms**: Divide-and-Conquer, Recurrence Relations (Master Theorem, Recursion Tree), Dynamic Programming (memoization of overlapping recursive subproblems).
@@ -376,4 +376,4 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 4. **(B), (C)** — In (A), multiplication by `n` happens after `f(n-1)` returns; in (D), `printf` happens after `f(n-1)` returns.
 5. **`15`** — `foo(1)=1`, `foo(2)=2`, `foo(3)=5`, `foo(4)=15`.
 
-- **Mastery Criteria**: Score $\ge 8/10$ without notes to proceed to [03. Arrays, Stacks, Queues, and Linked Lists](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/03_Arrays_Stacks_Queues_LinkedLists.md).
+- **Mastery Criteria**: Score $\ge 8/10$ without notes to proceed to [03. Arrays, Stacks, Queues, and Linked Lists](03_Arrays_Stacks_Queues_LinkedLists.md).

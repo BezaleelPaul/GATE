@@ -19,8 +19,8 @@
   *(Note: The official GATE DA syllabus text lists `Poisson` inside the `DA-PS-005` sentence alongside continuous distributions. Mathematically, the **Poisson distribution is strictly a discrete distribution** supported on $\{0, 1, 2, \dots\}$; we treat it accurately as discrete below while noting its close relationship to the continuous Exponential distribution.)*
 
 ### Prerequisites
-- [Module 01: Probability Axioms & Bayes' Theorem](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md)
-- [Module 02: Random Variables, Expectation & Variance](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/02_Random_Variables_and_Expectation.md)
+- [Module 01: Probability Axioms & Bayes' Theorem](01_Probability_Axioms_and_Bayes.md)
+- [Module 02: Random Variables, Expectation & Variance](02_Random_Variables_and_Expectation.md)
 
 ### Related CS vs. DA Topics & Depth Distinction
 | Distribution / Topic | GATE CS Emphasis | GATE DA Emphasis |

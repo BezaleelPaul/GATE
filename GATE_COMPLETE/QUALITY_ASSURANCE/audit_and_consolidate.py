@@ -9,7 +9,7 @@ import re
 from collections import defaultdict, Counter
 from pathlib import Path
 
-ROOT = Path("/home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE")
+ROOT = Path(__file__).resolve().parents[1]
 COVERAGE_CSV = ROOT / "MASTER_SYLLABUS_COVERAGE.csv"
 CS_PYQ_CSV = ROOT / "PYQ_DATABASE/CS_PYQ_ROWS.csv"
 DA_PYQ_CSV = ROOT / "PYQ_DATABASE/DA_PYQ_ROWS.csv"

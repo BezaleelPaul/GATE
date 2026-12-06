@@ -1,0 +1,22 @@
+# Normalize text newlines in the repo, but never rewrite committed blobs.
+* text=auto eol=lf
+
+# CSVs were committed with CRLF by the generator scripts; keep them byte-stable.
+*.csv   -text
+
+# Binary media and generated assets: no diffs, no EOL conversion.
+*.pdf   binary
+*.html  binary
+*.woff  binary
+*.woff2 binary
+*.ttf   binary
+*.otf   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.zip   binary
+
+# Mark the compiled book as generated so GitHub collapses it in diffs.
+GATE_COMPLETE/ALL_IN_ONE_BOOK/GATE_CS_DA_COMPLETE_BOOK.* linguist-generated=true
+GATE_COMPLETE/ALL_IN_ONE_BOOK/assets/**                      linguist-vendored=true

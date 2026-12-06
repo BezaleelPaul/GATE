@@ -12,9 +12,9 @@
   > *"Arrays, stacks, queues, linked lists, trees, binary search trees, binary heaps, graphs."*
 - **Unique Syllabus ID**: `CS-PDS-003` (Arrays & Strings: Row/Column Major, Pointer Arithmetic, and C-level Linear DS implementation)
 - **Prerequisites**:
-  - [01. C Programming, Pointers, and Memory Model](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/01_C_Programming_and_Pointers.md) (`CS-PDS-001`) — pointer arithmetic, array decay, `malloc`/`free`, `struct`.
+  - [01. C Programming, Pointers, and Memory Model](01_C_Programming_and_Pointers.md) (`CS-PDS-001`) — pointer arithmetic, array decay, `malloc`/`free`, `struct`.
 - **Related CS/DA Topics**:
-  - **Shared Concept Module (ADT & Algorithmic Depth)**: [01. Linear Data Structures: Arrays, Stacks, Queues, and Linked Lists](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md) (`SHARED-ADS-SQ`, `SHARED-ADS-LL`) — covers Stack applications (infix/postfix, parentheses), Circular Queue modular arithmetic, Queue-using-2-Stacks, Floyd's cycle detection, and ADT complexities for both CS and DA.
+  - **Shared Concept Module (ADT & Algorithmic Depth)**: [01. Linear Data Structures: Arrays, Stacks, Queues, and Linked Lists](../../SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md) (`SHARED-ADS-SQ`, `SHARED-ADS-LL`) — covers Stack applications (infix/postfix, parentheses), Circular Queue modular arithmetic, Queue-using-2-Stacks, Floyd's cycle detection, and ADT complexities for both CS and DA.
   - **CS-Specific Depth Here**: Memory address calculation in 1D/2D/3D arrays (Row-Major vs. Column-Major with arbitrary lower bounds), C 2D array pointer decay (`int (*)[C]` vs `int **`), null-terminated C strings (`'\0'`), and C `struct`-based pointer manipulation (`struct Node **head`).
 
 ---
@@ -77,7 +77,7 @@ $$a[i][j] \equiv *(a[i] + j) \equiv *(*(a + i) + j) \equiv ((int *)a)[i \times C
 
 ### 3. C Implementation Nuances for Stacks, Queues, and Linked Lists
 
-> **ADT & Algorithm Reference**: For full coverage of Stack applications (Infix-to-Postfix, Postfix Evaluation), Circular Queue `(rear + 1) % N`, Queue-using-2-Stacks, and Floyd's Cycle Detection, see [01. Linear Data Structures](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md).
+> **ADT & Algorithm Reference**: For full coverage of Stack applications (Infix-to-Postfix, Postfix Evaluation), Circular Queue `(rear + 1) % N`, Queue-using-2-Stacks, and Floyd's Cycle Detection, see [01. Linear Data Structures](../../SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md).
 
 Here we focus on **C pointer implementation traps** tested in GATE CS:
 
@@ -296,4 +296,4 @@ A circular queue is implemented using an array of size `8` (`0..7`), with `front
 4. **(A), (B), (C), (D)** — All four evaluate to `a[2][3]` (`*a` has type `int *` pointing to `a[0][0]`, so `*a + 15` points to `a[2][3]`).
 5. **(D)** — `'G','A','T','E','\0','C','S'` plus the implicit trailing `'\0'` = `8` bytes (`strlen` would return `4`, `sizeof` counts the entire array).
 
-- **Mastery Criteria**: Score $\ge 8/10$ without notes before moving to [01. Linear Data Structures (ADT & Algorithms)](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md).
+- **Mastery Criteria**: Score $\ge 8/10$ without notes before moving to [01. Linear Data Structures (ADT & Algorithms)](../../SHARED_CONCEPTS/Algorithms_and_DS/01_Linear_Data_Structures.md).

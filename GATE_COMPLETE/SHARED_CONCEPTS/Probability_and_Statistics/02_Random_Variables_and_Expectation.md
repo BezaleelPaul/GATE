@@ -18,7 +18,7 @@
   > *"conditional expectation and variance, mean, median, mode and standard deviation, correlation, and covariance,"*
 
 ### Prerequisites
-- [Module 01: Probability Axioms & Bayes' Theorem](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/SHARED_CONCEPTS/Probability_and_Statistics/01_Probability_Axioms_and_Bayes.md) (`CS-EM-PS-001`, `DA-PS-001`, `DA-PS-002`).
+- [Module 01: Probability Axioms & Bayes' Theorem](01_Probability_Axioms_and_Bayes.md) (`CS-EM-PS-001`, `DA-PS-001`, `DA-PS-002`).
 - Single-variable calculus (differentiation and definite/improper integration for continuous RVs).
 
 ### Related CS vs. DA Topics & Depth Distinction

@@ -16,8 +16,8 @@
   - High-school algebra and basic logical reasoning.
 - **Related CS/DA Topics**:
   - **GATE CS**:
-    - [02. Recursion](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/02_Recursion.md) (`CS-PDS-002`) — builds directly on C's stack frame, parameter passing, and `static` storage class.
-    - [03. Arrays, Stacks, Queues, and Linked Lists](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/03_Arrays_Stacks_Queues_LinkedLists.md) (`CS-PDS-003`) — applies pointer arithmetic and `struct` pointers to linear data structures.
+    - [02. Recursion](02_Recursion.md) (`CS-PDS-002`) — builds directly on C's stack frame, parameter passing, and `static` storage class.
+    - [03. Arrays, Stacks, Queues, and Linked Lists](03_Arrays_Stacks_Queues_LinkedLists.md) (`CS-PDS-003`) — applies pointer arithmetic and `struct` pointers to linear data structures.
     - **Compiler Design & COA**: Activation records, linkage, alignment/padding, and memory hierarchy.
   - **GATE DA**: GATE DA tests Python (`DA-PDA-001`) rather than C. While GATE CS focuses on explicit memory addresses, pointer arithmetic, static typing, and undefined behavior in C, GATE DA focuses on Python's object-reference model, dynamic typing, and scoping.
 
@@ -506,4 +506,4 @@ The following **verified official PYQs** from `PYQ_DATABASE/PYQ_MASTER_INDEX.csv
 4. **`10`** — `a = 1` (`c=1`), `b = 3` (`c=3`), `d = 6` (`c=6`). `1 + 3 + 6 = 10`.
 5. **`4`** — `struct A`: `x`(0), pad(1..3), `y`(4..7), `z`(8..9), trailing pad(10..11) $\implies 12$. `struct B`: `y`(0..3), `z`(4..5), `x`(6), trailing pad(7) $\implies 8$. $12 - 8 = 4$.
 
-- **Mastery Criteria**: Score $\ge 8/10$ without notes to proceed to [02. Recursion](file:///home/bezaleelpaul/Downloads/GATE/GATE_COMPLETE/GATE_CS/Programming_and_Data_Structures/02_Recursion.md).
+- **Mastery Criteria**: Score $\ge 8/10$ without notes to proceed to [02. Recursion](02_Recursion.md).
