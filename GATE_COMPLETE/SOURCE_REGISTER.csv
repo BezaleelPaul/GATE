@@ -1,0 +1,19 @@
+source_id,name,author_or_institution,type,url,license_or_access,retrieval_date,used_for
+SRC-001,GATE 2027 CS Official Syllabus,IIT Madras,Official PDF,https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CS_GATE2027_Syllabus.pdf,Public Official,2026-12-06,CS Syllabus Baseline
+SRC-002,GATE 2027 DA Official Syllabus,IIT Madras,Official PDF,https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/DA_GATE2027_Syllabus.pdf,Public Official,2026-12-06,DA Syllabus Baseline
+SRC-003,GATE 2027 GA Official Syllabus,IIT Madras,Official PDF,https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/GA_GATE2027_Syllabus.pdf,Public Official,2026-12-06,GA Syllabus Baseline
+SRC-004,MIT 18.06 Linear Algebra,Gilbert Strang / MIT OCW,OpenCourseWare,https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/,CC BY-NC-SA,2026-12-06,Linear Algebra
+SRC-005,MIT 6.042J Mathematics for Computer Science,Lehman Leighton Meyer / MIT OCW,OpenCourseWare,https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/,CC BY-NC-SA,2026-12-06,Discrete Math & Probability
+SRC-006,Introduction to Algorithms (CLRS 4th Ed),Cormen Leiserson Rivest Stein,Textbook Reference,https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/,Reference Only,2026-12-06,Algorithms & Data Structures
+SRC-007,Operating System Concepts (10th Ed),Silberschatz Galvin Gagne,Textbook Reference,https://www.os-book.com/,Reference Only,2026-12-06,Operating Systems
+SRC-008,Database System Concepts (7th Ed),Silberschatz Korth Sudarshan,Textbook Reference,https://www.db-book.com/,Reference Only,2026-12-06,Databases
+SRC-009,Computer Networking: A Top-Down Approach,Kurose & Ross,Textbook Reference,https://gaia.cs.umass.edu/kurose_ross/index.php,Reference Only,2026-12-06,Computer Networks
+SRC-010,Introduction to the Theory of Computation,Michael Sipser,Textbook Reference,https://math.mit.edu/~sipser/book.html,Reference Only,2026-12-06,Theory of Computation
+SRC-011,Compilers: Principles Techniques and Tools,Aho Lam Sethi Ullman (Dragon Book),Textbook Reference,https://suif.stanford.edu/dragonbook/,Reference Only,2026-12-06,Compiler Design
+SRC-012,Computer Organization and Design,Patterson & Hennessy,Textbook Reference,https://www.elsevier.com/,Reference Only,2026-12-06,COA
+SRC-013,Digital Design,M. Morris Mano & Ciletti,Textbook Reference,https://www.pearson.com/,Reference Only,2026-12-06,Digital Logic
+SRC-014,The C Programming Language (K&R),Kernighan & Ritchie,Textbook Reference,https://en.wikipedia.org/wiki/The_C_Programming_Language,Reference Only,2026-12-06,C Programming
+SRC-015,Pattern Recognition and Machine Learning,Christopher M. Bishop,Free PDF Textbook,https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/,Free Official PDF,2026-12-06,Machine Learning
+SRC-016,Artificial Intelligence: A Modern Approach (4th Ed),Russell & Norvig,Textbook Reference,https://aima.cs.berkeley.edu/,Reference Only,2026-12-06,Artificial Intelligence
+SRC-017,Probability and Statistics (IITM BS / NPTEL),IIT Madras / NPTEL,Free Courseware,https://nptel.ac.in/,Public Free,2026-12-06,Probability & Statistics
+SRC-018,GATE Overflow / Official IIT GATE Archive,GATE Organizing Institutes & Community,PYQ Archive,https://gate.iitk.ac.in/ / https://gateoverflow.in/,Public Official & Community,2026-12-06,PYQ Verification

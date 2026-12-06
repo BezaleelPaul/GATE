@@ -1,0 +1,133 @@
+pyq_id,paper,year,q_num,q_type,marks,syllabus_ids,primary_concept,secondary_concepts,difficulty,official_answer,key_status,source_url,retrieval_date
+DA-2024-Q01,DA,2024,1,MCQ,1,GA-AA-001,Verbal Analogy,,Easy,D,OFFICIAL_FINAL,https://gate2024.iisc.ac.in/question-papers/,2026-12-06
+DA-2024-Q11,DA,2024,11,MCQ,1,DA-PS-005,Poisson & Standard Normal Mean and Variance,,Easy,A,OFFICIAL_FINAL,https://gate2024.iisc.ac.in/question-papers/,2026-12-06
+DA-2025-Q01,DA,2025,1,MCQ,1,GA-AA-001,Verbal Analogy,,Easy,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q02,DA,2025,2,MCQ,1,GA-VA-001,Verb Tenses (Past Perfect Continuous),,Easy,B,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q03,DA,2025,3,MCQ,1,GA-QA-001,Pixel Intensity Grid Counting (Figure),,Easy,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q04,DA,2025,4,MCQ,1,GA-AA-001,Diagrammatic Number-Shape Association (Figure),,Medium,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q05,DA,2025,5,MCQ,1,GA-QA-002,Percentage Change in Rectangle Geometry,,Easy,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q06,DA,2025,6,MCQ,2,GA-VA-002,Dialogue Context & Idiomatic Response Matching,,Medium,B,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q07,DA,2025,7,MCQ,2,GA-QA-001,Monotonic Function Interpretation (Figure),,Medium,B,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q08,DA,2025,8,MCQ,2,GA-QA-002,Regular Dodecagon & Square Area Geometry,,Medium,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q09,DA,2025,9,MCQ,2,GA-QA-002,Exponential Equations,,Medium,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q10,DA,2025,10,MCQ,2,GA-QA-001,Bar Chart Data Interpretation & Expected Earnings,,Easy,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q11,DA,2025,11,MCQ,1,DA-PS-003; DA-PS-002,Law of Total Expectation,DA-PS-002,Easy,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q12,DA,2025,12,MCQ,1,DA-LA-003,Gaussian Elimination Complexity on Upper Triangular Matrix,,Medium,B,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q13,DA,2025,13,MCQ,1,DA-LA-005; DA-LA-003,Row-Stochastic Matrix Eigenvalues & Nullspace,DA-LA-003,Medium,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q14,DA,2025,14,MCQ,1,DA-CO-002,Taylor Series & Higher-Order Derivatives,,Medium,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q15,DA,2025,15,MCQ,1,DA-AI-002,Propositional Logic Equivalences & Implication,,Easy,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q16,DA,2025,16,MCQ,1,DA-DBW-002; DA-DBW-001,Dependency-Preserving Decomposition & Joins,DA-DBW-001,Easy,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q17,DA,2025,17,MCQ,1,DA-DBW-001,Relational Algebra / SQL Query Formulation,,Medium,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q18,DA,2025,18,MCQ,1,DA-PDA-002,Hash Table with Linear Probing,,Easy,D,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q19,DA,2025,19,MCQ,1,DA-PS-005,Continuous RV CDF & Median,,Easy,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q20,DA,2025,20,MCQ,1,DA-PS-003; DA-PS-005,Linear Transformation of Standard Normal RV,DA-PS-005,Medium,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q21,DA,2025,21,MCQ,1,DA-PS-005,Exponential Distribution Tail Probability,,Easy,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q22,DA,2025,22,MCQ,1,DA-ML-004; DA-ML-001,Linear Classifier & Margin Geometry,DA-ML-001,Medium,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q23,DA,2025,23,MCQ,1,DA-PDA-001,Python List Methods (extend vs append),,Easy,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q24,DA,2025,24,MSQ,1,DA-CO-001,Differentiability of Composite & Product Functions,,Medium,A;B;C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q25,DA,2025,25,MSQ,1,DA-LA-001,Orthonormal Basis & Linear Independence in R^n,,Easy,B;D,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q26,DA,2025,26,MSQ,1,DA-AI-003,Exact vs Approximate Inference in Bayesian Networks,,Easy,C;D,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q27,DA,2025,27,MSQ,1,DA-PDA-003,Binary Search Worst-Case Time Complexity,,Easy,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q28,DA,2025,28,MSQ,1,DA-LA-005; DA-LA-004,Rank-1 Update Matrix I + xx^T Eigenvalues & Invertibility,DA-LA-004,Medium,A;B,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q29,DA,2025,29,MSQ,1,DA-PDA-003,Insertion Sort Swap Count Analysis,,Medium,A;C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q30,DA,2025,30,MSQ,1,DA-ML-008,Hierarchical Clustering Dissimilarity (Single/Complete Linkage),,Medium,B;D,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q31,DA,2025,31,NAT,1,DA-PS-002; DA-PS-001,Bayes Theorem with Multi-Box Ball Draws,DA-PS-001,Medium,0.25 to 0.25,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q32,DA,2025,32,NAT,1,DA-CO-001,Limit at Infinity with Radicals,,Easy,0.5 to 0.5,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q33,DA,2025,33,NAT,1,DA-DBW-001,SQL Aggregation & Filtering on Loan Table,,Medium,3 to 3,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q34,DA,2025,34,NAT,1,DA-ML-001; DA-CO-003,Ordinary Least Squares (1D Linear Regression),DA-CO-003,Easy,0.285 to 0.287,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q35,DA,2025,35,NAT,1,DA-ML-003; DA-PS-002,Naive Bayes Classifier Posterior Calculation,DA-PS-002,Medium,0.39 to 0.41,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q36,DA,2025,36,MCQ,2,DA-PS-005; DA-PS-003,Chi-Squared(1) Variance from Standard Normal Squared,DA-PS-003,Easy,B,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q37,DA,2025,37,MCQ,2,DA-LA-004; DA-LA-005,Rank of Matrix Satisfying A^3 = A,DA-LA-005,Medium,D,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q38,DA,2025,38,MCQ,2,DA-LA-002; DA-LA-001,Gram Matrix Positive Definiteness,DA-LA-001,Medium,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q39,DA,2025,39,MCQ,2,DA-PS-005,Probability from Continuous CDF,,Medium,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q40,DA,2025,40,MCQ,2,DA-PS-004; DA-PS-006,Sum of i.i.d. Bernoulli RVs (Binomial / CLT),DA-PS-006,Medium,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q41,DA,2025,41,MCQ,2,DA-PS-005; DA-PS-004,Floor of Exponential RV (Geometric Distribution),DA-PS-004,Medium,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q42,DA,2025,42,MCQ,2,DA-ML-007,Feed-Forward Neural Network Forward Pass with ReLU,,Easy,A,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q43,DA,2025,43,MCQ,2,DA-AI-001,Minimax & Alpha-Beta Pruning on Game Trees,,Medium,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q44,DA,2025,44,MCQ,2,DA-AI-001,A* Search Algorithm & Heuristic Cost,,Medium,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q45,DA,2025,45,MCQ,2,DA-PS-001,Complement Probability on Independent Dice Rolls,,Easy,C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q46,DA,2025,46,MCQ,2,DA-DBW-005,OLAP Fact Table & Cuboid Cardinality,,Medium,D,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q47,DA,2025,47,MCQ,2,DA-PDA-001,Python Set Operations & Loop Trace,,Medium,B,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q48,DA,2025,48,MSQ,2,DA-ML-007; DA-CO-001,ReLU Activation Continuity & Differentiability,DA-CO-001,Easy,A;C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q49,DA,2025,49,MSQ,2,DA-CO-003,Single-Variable Optimization on Closed Interval,,Medium,C;D,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q50,DA,2025,50,MSQ,2,DA-LA-006; DA-LA-005,SVD & Eigenvalues of Sum of Outer Products,DA-LA-005,Hard,A;B,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q51,DA,2025,51,MSQ,2,DA-CO-003,Strict Convexity (f''(x) > 0) & Local/Global Minima,,Medium,B;C;D,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q52,DA,2025,52,MSQ,2,DA-LA-002,Norm-Preserving Linear Operators (Orthogonal Matrices),,Medium,A;D,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q53,DA,2025,53,MSQ,2,DA-ML-004,Hard-Margin Linear SVM Support Vectors & Margin,,Hard,B;C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q54,DA,2025,54,MSQ,2,DA-PS-006; DA-PS-004,Sample Proportion Estimator Properties,DA-PS-004,Medium,A;C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q55,DA,2025,55,MSQ,2,DA-ML-003,Nearest-Centroid / LDA Decision Boundary,,Medium,B;C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q56,DA,2025,56,MSQ,2,DA-DBW-001,Relational Schema & Foreign Key Queries,,Medium,B;C,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q57,DA,2025,57,MSQ,2,DA-DBW-002,"Functional Dependencies, Candidate Keys & Normal Forms",,Medium,B;D,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q58,DA,2025,58,MSQ,2,DA-PDA-005,Shortest Paths in Unweighted Undirected Graph,,Hard,A;C;D,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q59,DA,2025,59,NAT,2,DA-CO-001,Holder/Lipschitz Condition Implying Constant Function,,Medium,0 to 0,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q60,DA,2025,60,NAT,2,DA-ML-009; DA-LA-005,PCA Variance Explained & Covariance Eigenvalues,DA-LA-005,Hard,100 to 100,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q61,DA,2025,61,NAT,2,DA-PS-004; DA-PS-003,Binomial Distribution Expectation/Variance with Replacement,DA-PS-003,Medium,66.6 to 66.7,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q62,DA,2025,62,NAT,2,DA-DBW-001,SQL / Relational Algebra Join on Loan & Borrower,,Medium,1 to 1,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q63,DA,2025,63,NAT,2,DA-PDA-001,Python Recursion Trace,,Easy,160 to 160,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q64,DA,2025,64,NAT,2,DA-PDA-002,Stack Pseudocode Execution Trace,,Medium,24 to 24,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2025-Q65,DA,2025,65,NAT,2,DA-PDA-005,DFS Traversal on Directed Graph,,Hard,75 to 75,OFFICIAL_FINAL,https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf,2026-12-06
+DA-2026-Q01,DA,2026,1,MCQ,1,GA-AA-001,Verbal Analogy,,Easy,B,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q02,DA,2026,2,MCQ,1,GA-QA-002,Digit Product & Sum Number Theory,,Easy,B,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q03,DA,2026,3,MCQ,1,GA-SA-001,2D Spatial Puzzle Assembly (Figure),,Medium,A,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q04,DA,2026,4,MCQ,1,GA-QA-002,Logarithmic & Exponential Identity,,Medium,C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q05,DA,2026,5,MCQ,1,GA-VA-002,Counterfactual Conditional Inference,,Easy,D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q06,DA,2026,6,MCQ,2,GA-VA-001,Preposition Usage in Context,,Easy,A,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q07,DA,2026,7,MCQ,2,GA-QA-002; DA-PS-003,Descriptive Statistics Counting Puzzle,DA-PS-003,Hard,B,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q08,DA,2026,8,MCQ,2,GA-AA-001,Logical Deduction Puzzle (Chess Games),,Medium,D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q09,DA,2026,9,MCQ,2,GA-QA-002,Two-Digit Number & Digit Arithmetic Puzzle,,Hard,C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q10,DA,2026,10,MCQ,2,GA-QA-002,Circle Sector & Triangle Area Geometry (Figure),,Medium,C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q11,DA,2026,11,MCQ,1,DA-ML-009; DA-LA-005,Orthogonality of Principal Components in PCA,DA-LA-005,Easy,B,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q12,DA,2026,12,MCQ,1,DA-ML-006,Leave-One-Out Cross-Validation (LOOCV) Model Count,,Easy,C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q13,DA,2026,13,MCQ,1,DA-AI-001,Uninformed vs Informed Search (A*),,Easy,C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q14,DA,2026,14,MCQ,1,DA-AI-002,First-Order Predicate Logic Translation & Quantifiers,,Medium,C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q15,DA,2026,15,MCQ,1,DA-PDA-004,Randomized Quicksort Expected Time Complexity,,Easy,D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q16,DA,2026,16,MCQ,1,DA-PDA-001,Python Mutable Default Argument Behavior,,Easy,B,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q17,DA,2026,17,MCQ,1,DA-DBW-002,Candidate Keys from Functional Dependencies,,Medium,A,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q18,DA,2026,18,MCQ,1,DA-DBW-005,OLAP Data Cube Operations (Slice/Dice/Roll-up/Drill-down),,Easy,D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q19,DA,2026,19,MCQ,1,DA-PS-001,Subset Product Parity Combinatorics,,Medium,C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q20,DA,2026,20,MCQ,1,DA-PS-001,Stars and Bars Positive Integer Solutions,,Medium,A,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q21,DA,2026,21,MCQ,1,DA-LA-002; DA-LA-005,2D Rotation Matrix Powers,DA-LA-005,Easy,B,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q22,DA,2026,22,MCQ,1,DA-LA-001; DA-LA-004,Intersection of Ball and 2D Subspace in R^3,DA-LA-004,Medium,A,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q23,DA,2026,23,MSQ,1,DA-ML-001; DA-ML-008,Matching ML Tasks to Algorithms,DA-ML-008,Easy,B,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q24,DA,2026,24,MSQ,1,DA-AI-002,Propositional Entailment & Validity,,Easy,A;B;C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q25,DA,2026,25,MSQ,1,DA-PDA-002,Binary Tree Reconstruction from Pre-order & In-order,,Medium,A;B,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q26,DA,2026,26,MSQ,1,DA-DBW-002; DA-DBW-001,Referential Integrity & Foreign Key Operations,DA-DBW-001,Medium,A;B,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q27,DA,2026,27,MSQ,1,DA-CO-003; DA-CO-001,"Cubic Function Roots, Maxima & Minima",DA-CO-001,Medium,B;D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q28,DA,2026,28,MSQ,1,DA-PS-005,Standard Normal vs t_1 (Cauchy) Tail Comparison,,Medium,A;C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q29,DA,2026,29,NAT,1,DA-ML-001; DA-CO-003,Stochastic Gradient Descent Parameter Update,DA-CO-003,Easy,8.90 to 9.10,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q30,DA,2026,30,NAT,1,DA-AI-001,Minimax Game Tree with Alpha-Beta Pruning,,Medium,2 to 2,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q31,DA,2026,31,NAT,1,DA-PDA-003,Recursive Binary Search Comparison Count,,Medium,10 to 10,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q32,DA,2026,32,NAT,1,DA-DBW-003,B+ Tree Index Order & Pointer Sizing,,Medium,195 to 195,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q33,DA,2026,33,NAT,1,DA-PS-001,Counting Involutions (f(f(n)) = n),,Medium,10 to 10,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q34,DA,2026,34,NAT,1,DA-PS-005; DA-PS-002,Memoryless Property of Exponential Distribution,DA-PS-002,Easy,0.34 to 0.36,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q35,DA,2026,35,NAT,1,DA-CO-001,Infinite Double Geometric Series,,Easy,1 to 1,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q36,DA,2026,36,MCQ,2,DA-ML-008,Hierarchical Agglomerative Clustering with Manhattan Distance,,Medium,D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q37,DA,2026,37,MCQ,2,DA-ML-001; DA-ML-006,Purpose of L2 Regularizer in Ridge Regression,DA-ML-006,Easy,D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q38,DA,2026,38,MCQ,2,DA-AI-002,Propositional Logic Formalization,,Medium,B,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q39,DA,2026,39,MCQ,2,DA-PDA-001,Python Recursion Call Stack Trace,,Easy,C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q40,DA,2026,40,MCQ,2,DA-PDA-005,Directed Graph Properties & Traversals,,Medium,D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q41,DA,2026,41,MCQ,2,DA-DBW-003,B+ Tree Structure & Insertion/Search,,Medium,A,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q42,DA,2026,42,MCQ,2,DA-DBW-001,Relational Algebra Natural Join,,Medium,D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q43,DA,2026,43,MCQ,2,DA-DBW-005,Concept Hierarchies & Total Data Cuboids,,Medium,A,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q44,DA,2026,44,MCQ,2,DA-PS-003; DA-PS-005,Variance of Product of Independent Bernoulli & Normal RVs,DA-PS-005,Medium,A,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q45,DA,2026,45,MCQ,2,DA-CO-001; DA-PS-006,Limit of Poisson Partial Sum via CLT,DA-PS-006,Hard,A,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q46,DA,2026,46,MCQ,2,DA-LA-005; DA-LA-002,Eigenvalues & Trace of 3D Rotation Matrix,DA-LA-002,Medium,C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q47,DA,2026,47,MSQ,2,DA-ML-006,Classification Evaluation Metrics (Confusion Matrix),,Medium,A;B,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q48,DA,2026,48,MSQ,2,DA-AI-002,Validity of First-Order Logic Formulas,,Medium,B;C;D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q49,DA,2026,49,MSQ,2,DA-PDA-003,Bubble Sort vs Insertion Sort Comparisons,,Medium,B;C;D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q50,DA,2026,50,MSQ,2,DA-PDA-001,Python Closures & Lexical Scoping,,Easy,B;D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q51,DA,2026,51,MSQ,2,DA-DBW-001,SQL Query on Employee-Team Table,,Medium,A,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q52,DA,2026,52,MSQ,2,DA-LA-002; DA-LA-004,"Centering Matrix Properties (Symmetric, Idempotent, Projection)",DA-LA-004,Medium,A;D,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q53,DA,2026,53,MSQ,2,DA-PS-006; DA-PS-005,Distribution of Sample Mean & Variance of Normal RVs,DA-PS-005,Hard,A;B;C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q54,DA,2026,54,MSQ,2,DA-PS-004,Properties of Discrete RV CDF,,Easy,B;C,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q55,DA,2026,55,NAT,2,DA-ML-001,Linear Ridge Regression Objective with MAE,,Medium,6.90 to 7.10,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q56,DA,2026,56,NAT,2,DA-ML-007,MLP Parameter Count Calculation,,Easy,135 to 135,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q57,DA,2026,57,NAT,2,DA-PS-002,Bayes Theorem in Medical Diagnostic Testing,,Medium,0.76 to 0.78,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q58,DA,2026,58,NAT,2,DA-PDA-001; DA-PDA-003,Python Recursive Bubble-Pass Swap Counter,DA-PDA-003,Medium,8 to 8,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q59,DA,2026,59,NAT,2,DA-DBW-001,Tuple Relational Calculus Query Evaluation,,Hard,2 to 3,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q60,DA,2026,60,NAT,2,DA-DBW-001,Correlated Subquery in SQL,,Medium,3 to 3,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q61,DA,2026,61,NAT,2,DA-DBW-001; DA-DBW-002,ER Model with Multi-Valued Attribute Mapping,DA-DBW-002,Medium,4 to 4,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q62,DA,2026,62,NAT,2,DA-PS-003,Pairwise Squared Differences & Sum of Squared Deviations,,Hard,10 to 10,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q63,DA,2026,63,NAT,2,DA-PS-003; DA-PS-005,"Correlation of X ~ U(-1,1) and Y|X ~ U(x^2-0.1, x^2+0.1)",DA-PS-005,Medium,0 to 0,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q64,DA,2026,64,NAT,2,DA-PS-002; DA-PS-004,Joint Probability of Row & Column Sums in Bernoulli Matrix,DA-PS-004,Hard,0.08 to 0.12,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
+DA-2026-Q65,DA,2026,65,NAT,2,DA-LA-005; DA-LA-002,Rayleigh Quotient Maximization for Projection Matrix,DA-LA-002,Medium,1 to 1,OFFICIAL_FINAL,https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf,2026-12-06
