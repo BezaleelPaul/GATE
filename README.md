@@ -1,5 +1,8 @@
 # GATE COMPLETE — CS + DA
 
+> **Copyright notice.** GATE question papers and official material are the property of IIT, IISc and the organising institutes. They are reproduced here for personal study and reference; all rights remain with their respective owners. Solutions, notes and structure are original work.
+
+
 A self-contained, first-principles preparation library for **GATE Computer Science & Information Technology (CS)** and **GATE Data Science & Artificial Intelligence (DA)**, including General Aptitude.
 
 Everything lives in [`GATE_COMPLETE/`](GATE_COMPLETE/).
